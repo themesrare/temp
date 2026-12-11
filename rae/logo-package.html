@@ -1,1655 +1,2283 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>R ALAM ENTERPRISE — Official Brand Logo Package & Color System</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root,
-    [data-theme="light"] {
-      --canvas: #F8FAFC;
-      --surface: #FFFFFF;
-      --surface-alt: #FCFDFE;
-      --surface-muted: #F1F5F9;
-      --topbar-bg: rgba(255, 255, 255, 0.92);
-      --text-primary: #0A2540;
-      --text-secondary: #475569;
-      --text-muted: #94A3B8;
-      --navy: #0A2540;
-      --navy-soft: #133659;
-      --orange: #EA580C;
-      --orange-dark: #9A3412;
-      --steel: #475569;
-      --steel-light: #94A3B8;
-      --border: #E2E8F0;
-      --border-strong: #CBD5E1;
-      --badge-bg: #FFF7ED;
-      --badge-border: #FED7AA;
-      --btn-primary-bg: #0A2540;
-      --btn-primary-hover: #133659;
-      --tab-active-bg: #0A2540;
-      --radius: 14px;
-      --shadow-xs: 0 1px 2px rgba(10, 37, 64, 0.05);
-      --shadow-sm: 0 4px 14px rgba(10, 37, 64, 0.06);
-      --shadow-md: 0 12px 32px rgba(10, 37, 64, 0.10);
-      --shadow-lg: 0 24px 60px rgba(10, 37, 64, 0.18);
-    }
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>R ALAM ENTERPRISE — Official Brand Logo Package & Color System</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ <style>
+  :root,
+  [data-theme="light"] {
+   --canvas: #F8FAFC;
+   --surface: #FFFFFF;
+   --surface-alt: #FCFDFE;
+   --surface-muted: #F1F5F9;
+   --topbar-bg: rgba(255, 255, 255, 0.92);
+   --text-primary: #0A2540;
+   --text-secondary: #475569;
+   --text-muted: #94A3B8;
+   --navy: #0A2540;
+   --navy-soft: #133659;
+   --orange: #EA580C;
+   --orange-dark: #9A3412;
+   --steel: #475569;
+   --steel-light: #94A3B8;
+   --border: #E2E8F0;
+   --border-strong: #CBD5E1;
+   --badge-bg: #FFF7ED;
+   --badge-border: #FED7AA;
+   --btn-primary-bg: #0A2540;
+   --btn-primary-hover: #133659;
+   --tab-active-bg: #0A2540;
+   --radius: 14px;
+   --shadow-xs: 0 1px 2px rgba(10, 37, 64, 0.05);
+   --shadow-sm: 0 4px 14px rgba(10, 37, 64, 0.06);
+   --shadow-md: 0 12px 32px rgba(10, 37, 64, 0.10);
+   --shadow-lg: 0 24px 60px rgba(10, 37, 64, 0.18);
+  }
 
-    [data-theme="dark"] {
-      --canvas: #061322;
-      --surface: #0B1D31;
-      --surface-alt: #0E233B;
-      --surface-muted: #102842;
-      --topbar-bg: rgba(6, 19, 34, 0.92);
-      --text-primary: #F8FAFC;
-      --text-secondary: #CBD5E1;
-      --text-muted: #94A3B8;
-      --navy: #F8FAFC;
-      --navy-soft: #E2E8F0;
-      --orange: #EA580C;
-      --orange-dark: #C2410C;
-      --steel: #CBD5E1;
-      --steel-light: #94A3B8;
-      --border: #19304A;
-      --border-strong: #28476B;
-      --badge-bg: rgba(234, 88, 12, 0.14);
-      --badge-border: rgba(234, 88, 12, 0.35);
-      --btn-primary-bg: #EA580C;
-      --btn-primary-hover: #DC4E07;
-      --tab-active-bg: #EA580C;
-      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
-      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
-      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.5);
-    }
+  [data-theme="dark"] {
+   --canvas: #061322;
+   --surface: #0B1D31;
+   --surface-alt: #0E233B;
+   --surface-muted: #102842;
+   --topbar-bg: rgba(6, 19, 34, 0.92);
+   --text-primary: #F8FAFC;
+   --text-secondary: #CBD5E1;
+   --text-muted: #94A3B8;
+   --navy: #F8FAFC;
+   --navy-soft: #E2E8F0;
+   --orange: #EA580C;
+   --orange-dark: #C2410C;
+   --steel: #CBD5E1;
+   --steel-light: #94A3B8;
+   --border: #19304A;
+   --border-strong: #28476B;
+   --badge-bg: rgba(234, 88, 12, 0.14);
+   --badge-border: rgba(234, 88, 12, 0.35);
+   --btn-primary-bg: #EA580C;
+   --btn-primary-hover: #DC4E07;
+   --tab-active-bg: #EA580C;
+   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+   --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
+   --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
+   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.5);
+  }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
-      background: var(--canvas);
-      color: var(--text-primary);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  * {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+  }
 
-    /* Top Sticky Navigation */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 80;
-      background: var(--topbar-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .topbar-inner {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 11px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-    .nav-brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      shrink: 0;
-    }
-    .nav-brand svg { height: 32px; width: auto; display: block; }
-    .nav-divider { width: 1px; height: 20px; background: var(--border-strong); }
-    .nav-badge {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--orange);
-      background: var(--badge-bg);
-      border: 1px solid var(--badge-border);
-      padding: 4px 10px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
+  html {
+   scroll-behavior: smooth;
+  }
 
-    /* Compact Left-Side Theme Switcher (Light / Dark / System) */
-    .theme-switcher {
-      display: inline-flex;
-      align-items: center;
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 2px;
-      gap: 2px;
-      flex-shrink: 0;
-    }
-    .theme-btn {
-      width: 28px;
-      height: 28px;
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      border-radius: 7px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .theme-btn:hover { color: var(--text-primary); }
-    .theme-btn.active {
-      background: var(--tab-active-bg);
-      color: #FFFFFF;
-      box-shadow: var(--shadow-xs);
-    }
+  body {
+   font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+   background: var(--canvas);
+   color: var(--text-primary);
+   line-height: 1.55;
+   -webkit-font-smoothing: antialiased;
+   transition: background-color 0.2s ease, color 0.2s ease;
+  }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-secondary);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 7px 11px;
-      border-radius: 8px;
-      transition: all 0.16s;
-      white-space: nowrap;
-    }
-    .nav-links a:hover { background: var(--surface-muted); color: var(--text-primary); }
+  .mono {
+   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
 
-    /* Mobile Hamburger Button & Drawer */
-    .hamburger-btn {
-      display: none;
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--text-primary);
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .mobile-menu {
-      display: none;
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      padding: 12px 16px 16px;
-      flex-direction: column;
-      gap: 6px;
-      box-shadow: var(--shadow-md);
-    }
-    .mobile-menu.open { display: flex; }
-    .mobile-menu a {
-      text-decoration: none;
-      color: var(--text-primary);
-      font-size: 14px;
-      font-weight: 700;
-      padding: 10px 12px;
-      border-radius: 9px;
-      background: var(--surface-muted);
-    }
-    .mobile-menu a:hover { color: var(--orange); }
+  /* Top Sticky Navigation */
+  .topbar {
+   position: sticky;
+   top: 0;
+   z-index: 80;
+   background: var(--topbar-bg);
+   backdrop-filter: blur(12px);
+   -webkit-backdrop-filter: blur(12px);
+   border-bottom: 1px solid var(--border);
+  }
 
-    /* Main Container */
-    .wrap {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 28px 24px 64px;
-      display: grid;
-      gap: 44px;
-    }
+  .topbar-inner {
+   max-width: 1320px;
+   margin: 0 auto;
+   padding: 11px 24px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+  }
 
-    /* Section Header Pattern */
-    .sec-head {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-    .sec-eyebrow {
-      font-size: 11.5px;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--orange);
-      margin-bottom: 5px;
-      display: block;
-    }
-    .sec-title {
-      font-size: clamp(21px, 2.6vw, 30px);
-      font-weight: 800;
-      color: var(--text-primary);
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-    }
-    .sec-desc {
-      font-size: 14px;
-      color: var(--text-secondary);
-      margin-top: 6px;
-      max-width: 680px;
-    }
+  .topbar-left {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   min-width: 0;
+   flex-shrink: 0;
+  }
 
-    /* =================================================================
-       01 / READY-TO-DOWNLOAD PRODUCTION VARIANT GALLERY (NOW SECTION 1)
+  .nav-brand {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   text-decoration: none;
+   flex-shrink: 0;
+  }
+
+  .nav-brand svg {
+   height: 32px;
+   width: auto;
+   display: block;
+  }
+
+  .nav-divider {
+   width: 1px;
+   height: 20px;
+   background: var(--border-strong);
+  }
+
+  .nav-badge {
+   font-size: 11px;
+   font-weight: 700;
+   letter-spacing: 0.08em;
+   text-transform: uppercase;
+   color: var(--orange);
+   background: var(--badge-bg);
+   border: 1px solid var(--badge-border);
+   padding: 4px 10px;
+   border-radius: 999px;
+   white-space: nowrap;
+  }
+
+  /* Theme Switcher (Desktop: beside brand | Mobile: immediately left of hamburger) */
+  .theme-switcher {
+   display: inline-flex;
+   align-items: center;
+   background: var(--surface-muted);
+   border: 1px solid var(--border);
+   border-radius: 9px;
+   padding: 2px;
+   gap: 2px;
+   flex-shrink: 0;
+   margin-right: auto;
+  }
+
+  .theme-btn {
+   width: 28px;
+   height: 28px;
+   border: none;
+   background: transparent;
+   color: var(--text-secondary);
+   border-radius: 7px;
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   transition: all 0.15s ease;
+  }
+
+  .theme-btn:hover {
+   color: var(--text-primary);
+  }
+
+  .theme-btn.active {
+   background: var(--tab-active-bg);
+   color: #FFFFFF;
+   box-shadow: var(--shadow-xs);
+  }
+
+  .nav-links {
+   display: flex;
+   align-items: center;
+   gap: 6px;
+  }
+
+  .nav-links a {
+   text-decoration: none;
+   color: var(--text-secondary);
+   font-size: 13px;
+   font-weight: 600;
+   padding: 7px 11px;
+   border-radius: 8px;
+   transition: all 0.16s;
+   white-space: nowrap;
+  }
+
+  .nav-links a:hover {
+   background: var(--surface-muted);
+   color: var(--text-primary);
+  }
+
+  /* Mobile Hamburger Button & Drawer */
+  .hamburger-btn {
+   display: none;
+   width: 38px;
+   height: 38px;
+   border-radius: 9px;
+   border: 1px solid var(--border-strong);
+   background: var(--surface);
+   color: var(--text-primary);
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   flex-shrink: 0;
+  }
+
+  .mobile-menu {
+   display: none;
+   border-top: 1px solid var(--border);
+   background: var(--surface);
+   padding: 12px 16px 16px;
+   flex-direction: column;
+   gap: 6px;
+   box-shadow: var(--shadow-md);
+  }
+
+  .mobile-menu.open {
+   display: flex;
+  }
+
+  .mobile-menu a {
+   text-decoration: none;
+   color: var(--text-primary);
+   font-size: 14px;
+   font-weight: 700;
+   padding: 10px 12px;
+   border-radius: 9px;
+   background: var(--surface-muted);
+  }
+
+  .mobile-menu a:hover {
+   color: var(--orange);
+  }
+
+  /* Main Container */
+  .wrap {
+   max-width: 1320px;
+   margin: 0 auto;
+   padding: 28px 24px 64px;
+   display: grid;
+   gap: 44px;
+  }
+
+  /* Section Header Pattern */
+  .sec-head {
+   display: flex;
+   align-items: flex-end;
+   justify-content: space-between;
+   gap: 16px;
+   flex-wrap: wrap;
+   margin-bottom: 18px;
+  }
+
+  .sec-eyebrow {
+   font-size: 11.5px;
+   font-weight: 800;
+   letter-spacing: 0.14em;
+   text-transform: uppercase;
+   color: var(--orange);
+   margin-bottom: 5px;
+   display: block;
+  }
+
+  .sec-title {
+   font-size: clamp(21px, 2.6vw, 30px);
+   font-weight: 800;
+   color: var(--text-primary);
+   letter-spacing: -0.02em;
+   line-height: 1.2;
+  }
+
+  .sec-desc {
+   font-size: 14px;
+   color: var(--text-secondary);
+   margin-top: 6px;
+   max-width: 680px;
+  }
+
+  /* =================================================================
+       CLEAN SLIDER CONTROLS (USED IN SECTION 1 & SECTION 2)
        ================================================================= */
-    .variants-toolbar {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow-xs);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .gallery-export-settings {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .toolbar-lbl {
-      font-size: 11.5px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--orange);
-    }
-    .check-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: var(--surface-muted);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-primary);
-      cursor: pointer;
-      user-select: none;
-    }
-    .check-pill input[type="checkbox"] {
-      width: 15px;
-      height: 15px;
-      accent-color: var(--orange);
-      cursor: pointer;
-    }
+  .slider-control {
+   display: inline-flex;
+   align-items: center;
+   gap: 10px;
+   background: var(--surface-muted);
+   border: 1px solid var(--border);
+   border-radius: 9px;
+   padding: 6px 12px;
+  }
 
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 16px;
-    }
-    .variant-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow-xs);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.18s, box-shadow 0.18s;
-    }
-    .variant-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-    .variant-stage {
-      height: 136px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 22px 24px;
-      position: relative;
-      cursor: pointer;
-    }
-    .variant-stage svg { max-height: 76px; max-width: 100%; width: auto; height: auto; }
-    .variant-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: rgba(255,255,255,0.92);
-      color: #0A2540;
-      border: 1px solid rgba(10,37,64,0.12);
-    }
-    .variant-body {
-      padding: 12px 14px 14px;
-      border-top: 1px solid var(--border);
-      display: grid;
-      gap: 10px;
-      flex: 1;
-    }
-    .variant-title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .variant-title-row h4 { font-size: 14px; font-weight: 800; color: var(--text-primary); }
-    .variant-title-row span { font-size: 11px; color: var(--text-secondary); }
-    .variant-actions {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 5px;
-    }
+  .slider-meta {
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   white-space: nowrap;
+  }
 
-    /* =================================================================
+  .slider-label {
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-secondary);
+  }
+
+  .slider-val {
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-primary);
+   background: var(--surface);
+   border: 1px solid var(--border-strong);
+   padding: 2px 7px;
+   border-radius: 6px;
+   min-width: 58px;
+   text-align: center;
+  }
+
+  .slider-val.pad-val {
+   min-width: 44px;
+  }
+
+  .range-slider {
+   -webkit-appearance: none;
+   appearance: none;
+   width: 120px;
+   height: 5px;
+   border-radius: 999px;
+   background: var(--border-strong);
+   outline: none;
+   cursor: pointer;
+  }
+
+  .range-slider::-webkit-slider-thumb {
+   -webkit-appearance: none;
+   appearance: none;
+   width: 16px;
+   height: 16px;
+   border-radius: 50%;
+   background: var(--orange);
+   border: 2px solid #FFFFFF;
+   box-shadow: 0 1px 4px rgba(10, 37, 64, 0.35);
+   cursor: pointer;
+   transition: transform 0.12s ease;
+  }
+
+  .range-slider::-webkit-slider-thumb:hover {
+   transform: scale(1.12);
+  }
+
+  .range-slider::-moz-range-thumb {
+   width: 16px;
+   height: 16px;
+   border-radius: 50%;
+   background: var(--orange);
+   border: 2px solid #FFFFFF;
+   box-shadow: 0 1px 4px rgba(10, 37, 64, 0.35);
+   cursor: pointer;
+   transition: transform 0.12s ease;
+  }
+
+  /* =================================================================
+       01 / READY-TO-DOWNLOAD PRODUCTION VARIANT GALLERY
+       ================================================================= */
+  .variants-toolbar {
+   background: var(--surface);
+   border: 1px solid var(--border);
+   border-radius: var(--radius);
+   padding: 12px 16px;
+   margin-bottom: 18px;
+   box-shadow: var(--shadow-xs);
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+   flex-wrap: wrap;
+  }
+
+  .gallery-export-settings {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   flex-wrap: wrap;
+  }
+
+  .toolbar-lbl {
+   font-size: 11.5px;
+   font-weight: 800;
+   text-transform: uppercase;
+   letter-spacing: 0.08em;
+   color: var(--orange);
+  }
+
+  .gallery-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+   gap: 16px;
+  }
+
+  .variant-card {
+   background: var(--surface);
+   border: 1px solid var(--border);
+   border-radius: var(--radius);
+   overflow: hidden;
+   box-shadow: var(--shadow-xs);
+   display: flex;
+   flex-direction: column;
+   transition: transform 0.18s, box-shadow 0.18s;
+  }
+
+  .variant-card:hover {
+   transform: translateY(-3px);
+   box-shadow: var(--shadow-md);
+  }
+
+  .variant-stage {
+   height: 136px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 22px 24px;
+   position: relative;
+   cursor: pointer;
+  }
+
+  .variant-stage svg {
+   max-height: 76px;
+   max-width: 100%;
+   width: auto;
+   height: auto;
+  }
+
+  .variant-tag {
+   position: absolute;
+   top: 10px;
+   left: 10px;
+   font-size: 10px;
+   font-weight: 700;
+   letter-spacing: 0.06em;
+   text-transform: uppercase;
+   padding: 3px 8px;
+   border-radius: 999px;
+   background: rgba(255, 255, 255, 0.92);
+   color: #0A2540;
+   border: 1px solid rgba(10, 37, 64, 0.12);
+  }
+
+  .variant-body {
+   padding: 12px 14px 14px;
+   border-top: 1px solid var(--border);
+   display: grid;
+   gap: 10px;
+   flex: 1;
+  }
+
+  .variant-title-row {
+   display: flex;
+   justify-content: space-between;
+   align-items: baseline;
+   gap: 6px;
+   flex-wrap: wrap;
+  }
+
+  .variant-title-row h4 {
+   font-size: 14px;
+   font-weight: 800;
+   color: var(--text-primary);
+  }
+
+  .variant-title-row span {
+   font-size: 11px;
+   color: var(--text-secondary);
+  }
+
+  .variant-actions {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 5px;
+  }
+
+  /* =================================================================
        02 / INTERACTIVE LOGO PACKAGE STUDIO
        ================================================================= */
-    .studio-grid {
-      display: grid;
-      grid-template-columns: 1.55fr 1fr;
-      gap: 20px;
-      align-items: start;
-    }
+  .studio-grid {
+   display: grid;
+   grid-template-columns: 1.55fr 1fr;
+   gap: 20px;
+   align-items: start;
+  }
 
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow-sm);
-    }
+  .card {
+   background: var(--surface);
+   border: 1px solid var(--border);
+   border-radius: var(--radius);
+   box-shadow: var(--shadow-sm);
+  }
 
-    /* Left Stage Card */
-    .stage-card {
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
+  /* Left Stage Card */
+  .stage-card {
+   overflow: hidden;
+   display: flex;
+   flex-direction: column;
+  }
 
-    .stage-top {
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      background: var(--surface-alt);
-    }
+  .stage-top {
+   padding: 14px 18px;
+   border-bottom: 1px solid var(--border);
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+   flex-wrap: wrap;
+   background: var(--surface-alt);
+  }
 
-    /* Segmented Tabs */
-    .seg-tabs {
-      display: inline-flex;
-      background: var(--surface-muted);
-      padding: 3px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      gap: 2px;
-    }
-    .seg-tab {
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      padding: 7px 13px;
-      border-radius: 7px;
-      cursor: pointer;
-      transition: all 0.16s;
-      white-space: nowrap;
-    }
-    .seg-tab:hover { color: var(--text-primary); }
-    .seg-tab.active {
-      background: var(--tab-active-bg);
-      color: #FFFFFF;
-      box-shadow: var(--shadow-xs);
-    }
+  /* Segmented Tabs */
+  .seg-tabs {
+   display: inline-flex;
+   background: var(--surface-muted);
+   padding: 3px;
+   border-radius: 10px;
+   border: 1px solid var(--border);
+   gap: 2px;
+  }
 
-    /* Background Picker Chips */
-    .bg-strip {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      flex-wrap: wrap;
-    }
-    .bg-lbl { font-size: 11.5px; font-weight: 700; color: var(--text-secondary); margin-right: 2px; }
-    .bg-chip {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      border: 2px solid var(--border-strong);
-      cursor: pointer;
-      transition: transform 0.14s, border-color 0.14s;
-    }
-    .bg-chip:hover { transform: scale(1.1); }
-    .bg-chip.active {
-      border-color: var(--orange);
-      box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.28);
-    }
-    .checker-bg {
-      background-image: linear-gradient(45deg, #CBD5E1 25%, transparent 25%),
-                        linear-gradient(-45deg, #CBD5E1 25%, transparent 25%),
-                        linear-gradient(45deg, transparent 75%, #CBD5E1 75%),
-                        linear-gradient(-45deg, transparent 75%, #CBD5E1 75%);
-      background-size: 14px 14px;
-      background-position: 0 0, 0 7px, 7px -7px, -7px 0;
-      background-color: #FFFFFF;
-    }
+  .seg-tab {
+   border: none;
+   background: transparent;
+   color: var(--text-secondary);
+   font-family: inherit;
+   font-size: 12.5px;
+   font-weight: 700;
+   padding: 7px 13px;
+   border-radius: 7px;
+   cursor: pointer;
+   transition: all 0.16s;
+   white-space: nowrap;
+  }
 
-    /* Preset Strip */
-    .preset-strip {
-      padding: 12px 18px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      flex-wrap: wrap;
-      background: var(--surface);
-    }
-    .preset-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      border: 1px solid var(--border);
-      background: var(--surface-muted);
-      color: var(--text-primary);
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    .preset-pill:hover { border-color: var(--text-primary); background: var(--surface); }
-    .preset-pill.active {
-      background: var(--tab-active-bg);
-      color: #FFFFFF;
-      border-color: var(--tab-active-bg);
-    }
-    .pdot {
-      width: 11px; height: 11px; border-radius: 50%;
-      border: 1px solid rgba(0,0,0,0.22);
-      display: inline-block;
-    }
+  .seg-tab:hover {
+   color: var(--text-primary);
+  }
 
-    /* Live Preview Canvas */
-    .preview-canvas {
-      min-height: 360px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 48px 36px;
-      position: relative;
-      transition: background-color 0.22s ease;
-      background-color: #F8FAFC;
-      overflow: hidden;
-    }
-    .preview-canvas.checker-large {
-      background-image: linear-gradient(45deg, #CBD5E1 25%, transparent 25%),
-                        linear-gradient(-45deg, #CBD5E1 25%, transparent 25%),
-                        linear-gradient(45deg, transparent 75%, #CBD5E1 75%),
-                        linear-gradient(-45deg, transparent 75%, #CBD5E1 75%);
-      background-size: 22px 22px;
-      background-position: 0 0, 0 11px, 11px -11px, -11px 0;
-      background-color: #FFFFFF;
-    }
-    .preview-host {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      max-width: 100%;
-      transition: transform 0.16s ease;
-    }
-    .preview-host svg {
-      max-width: 100%;
-      height: auto;
-      display: block;
-    }
-    .canvas-meta {
-      position: absolute;
-      bottom: 12px;
-      left: 16px;
-      right: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      pointer-events: none;
-    }
-    .meta-badge {
-      background: rgba(10, 37, 64, 0.86);
-      color: #E2E8F0;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 6px;
-      backdrop-filter: blur(6px);
-      pointer-events: auto;
-    }
-    .meta-badge strong { color: #FDBA74; }
+  .seg-tab.active {
+   background: var(--tab-active-bg);
+   color: #FFFFFF;
+   box-shadow: var(--shadow-xs);
+  }
 
-    /* Bottom Primary Export Action Bar */
-    .export-bar {
-      padding: 16px 18px;
-      border-top: 1px solid var(--border);
-      background: var(--surface-alt);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .export-btns {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      padding: 9px 15px;
-      border-radius: 9px;
-      cursor: pointer;
-      transition: all 0.16s;
-      white-space: nowrap;
-    }
-    .btn:hover { border-color: var(--orange); background: var(--surface-muted); transform: translateY(-1px); }
-    .btn.primary {
-      background: var(--btn-primary-bg);
-      border-color: var(--btn-primary-bg);
-      color: #FFFFFF;
-    }
-    .btn.primary:hover { background: var(--btn-primary-hover); }
-    .btn.accent {
-      background: var(--orange);
-      border-color: var(--orange);
-      color: #FFFFFF;
-    }
-    .btn.accent:hover { background: #DC4E07; }
-    .btn.sm {
-      font-size: 11.5px;
-      padding: 5px 9px;
-      border-radius: 7px;
-    }
+  /* Background Picker Chips */
+  .bg-strip {
+   display: flex;
+   align-items: center;
+   gap: 7px;
+   flex-wrap: wrap;
+  }
 
-    .export-opts-inline {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .select-clean {
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 7px 10px;
-      border-radius: 8px;
-      outline: none;
-      cursor: pointer;
-    }
-    .select-clean:focus { border-color: var(--orange); }
+  .bg-lbl {
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-secondary);
+   margin-right: 2px;
+  }
 
-    /* Right Custom Color Inspector */
-    .inspector-card {
-      padding: 18px;
-      display: grid;
-      gap: 16px;
-    }
-    .insp-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-    .insp-head h3 { font-size: 15.5px; font-weight: 800; color: var(--text-primary); }
-    .insp-sub-title {
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--orange);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
+  .bg-chip {
+   width: 24px;
+   height: 24px;
+   border-radius: 7px;
+   border: 2px solid var(--border-strong);
+   cursor: pointer;
+   transition: transform 0.14s, border-color 0.14s;
+  }
 
-    .color-list {
-      display: grid;
-      gap: 7px;
-    }
-    .color-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: center;
-      gap: 10px;
-      padding: 7px 10px;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      background: var(--surface-muted);
-      transition: border-color 0.15s, background 0.15s;
-    }
-    .color-row:hover { border-color: var(--border-strong); background: var(--surface); }
-    .color-row-label {
-      display: flex;
-      flex-direction: column;
-    }
-    .color-row-label strong { font-size: 12.5px; font-weight: 700; color: var(--text-primary); line-height: 1.25; }
-    .color-row-label span { font-size: 10.5px; color: var(--text-secondary); }
+  .bg-chip:hover {
+   transform: scale(1.1);
+  }
 
-    .color-input-pair {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: 7px;
-      padding: 3px 6px;
-    }
-    .color-input-pair input[type="color"] {
-      width: 24px;
-      height: 22px;
-      border: none;
-      background: transparent;
-      cursor: pointer;
-      padding: 0;
-      border-radius: 4px;
-    }
-    .color-input-pair input[type="text"] {
-      width: 68px;
-      border: none;
-      outline: none;
-      font-family: ui-monospace, monospace;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--text-primary);
-      text-transform: uppercase;
-      background: transparent;
-    }
+  .bg-chip.active {
+   border-color: var(--orange);
+   box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.28);
+  }
 
-    .quick-palette-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 9px 11px;
-      background: var(--surface-muted);
-      border-radius: 9px;
-      font-size: 11.5px;
-      color: var(--text-secondary);
-      flex-wrap: wrap;
-    }
-    .qp-dots { display: flex; gap: 5px; align-items: center; }
-    .qp-dot {
-      width: 18px; height: 18px; border-radius: 50%;
-      border: 1.5px solid rgba(148, 163, 184, 0.45);
-      cursor: pointer;
-    }
+  .checker-bg {
+   background-image: linear-gradient(45deg, #CBD5E1 25%, transparent 25%),
+    linear-gradient(-45deg, #CBD5E1 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #CBD5E1 75%),
+    linear-gradient(-45deg, transparent 75%, #CBD5E1 75%);
+   background-size: 14px 14px;
+   background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+   background-color: #FFFFFF;
+  }
 
-    .toggle-line {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      gap: 8px;
-    }
-    .toggle-line input[type="checkbox"] {
-      width: 16px; height: 16px;
-      accent-color: var(--orange);
-      cursor: pointer;
-    }
+  /* Preset Strip */
+  .preset-strip {
+   padding: 12px 18px;
+   border-bottom: 1px solid var(--border);
+   display: flex;
+   align-items: center;
+   gap: 7px;
+   flex-wrap: wrap;
+   background: var(--surface);
+  }
 
-    /* =================================================================
+  .preset-pill {
+   display: inline-flex;
+   align-items: center;
+   gap: 7px;
+   border: 1px solid var(--border);
+   background: var(--surface-muted);
+   color: var(--text-primary);
+   padding: 6px 11px;
+   border-radius: 999px;
+   font-family: inherit;
+   font-size: 12px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: all 0.15s;
+  }
+
+  .preset-pill:hover {
+   border-color: var(--text-primary);
+   background: var(--surface);
+  }
+
+  .preset-pill.active {
+   background: var(--tab-active-bg);
+   color: #FFFFFF;
+   border-color: var(--tab-active-bg);
+  }
+
+  .pdot {
+   width: 11px;
+   height: 11px;
+   border-radius: 50%;
+   border: 1px solid rgba(0, 0, 0, 0.22);
+   display: inline-block;
+  }
+
+  /* Live Preview Canvas */
+  .preview-canvas {
+   min-height: 360px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 40px 32px 54px;
+   position: relative;
+   transition: background-color 0.22s ease;
+   background-color: #F8FAFC;
+   overflow: hidden;
+  }
+
+  .preview-canvas.checker-large {
+   background-image: linear-gradient(45deg, #CBD5E1 25%, transparent 25%),
+    linear-gradient(-45deg, #CBD5E1 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #CBD5E1 75%),
+    linear-gradient(-45deg, transparent 75%, #CBD5E1 75%);
+   background-size: 22px 22px;
+   background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+   background-color: #FFFFFF;
+  }
+
+  .preview-host {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   max-width: 100%;
+   position: relative;
+  }
+
+  .preview-host svg {
+   max-width: 100%;
+   height: auto;
+   display: block;
+  }
+
+  .canvas-meta {
+   position: absolute;
+   bottom: 12px;
+   left: 16px;
+   right: 16px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 8px;
+   flex-wrap: wrap;
+   pointer-events: none;
+  }
+
+  .meta-badge {
+   background: rgba(10, 37, 64, 0.86);
+   color: #E2E8F0;
+   font-size: 11px;
+   font-weight: 600;
+   padding: 4px 10px;
+   border-radius: 6px;
+   backdrop-filter: blur(6px);
+   pointer-events: auto;
+  }
+
+  .meta-badge strong {
+   color: #FDBA74;
+  }
+
+  /* Bottom Primary Export Action Bar */
+  .export-bar {
+   padding: 14px 18px;
+   border-top: 1px solid var(--border);
+   background: var(--surface-alt);
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+  }
+
+  .export-bar-row {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 10px;
+   flex-wrap: wrap;
+  }
+
+  .export-btns {
+   display: flex;
+   gap: 8px;
+   flex-wrap: wrap;
+   align-items: center;
+  }
+
+  .btn {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   gap: 6px;
+   border: 1px solid var(--border-strong);
+   background: var(--surface);
+   color: var(--text-primary);
+   font-family: inherit;
+   font-size: 13px;
+   font-weight: 700;
+   padding: 9px 15px;
+   border-radius: 9px;
+   cursor: pointer;
+   transition: all 0.16s;
+   white-space: nowrap;
+  }
+
+  .btn:hover {
+   border-color: var(--orange);
+   background: var(--surface-muted);
+   transform: translateY(-1px);
+  }
+
+  .btn.primary {
+   background: var(--btn-primary-bg);
+   border-color: var(--btn-primary-bg);
+   color: #FFFFFF;
+  }
+
+  .btn.primary:hover {
+   background: var(--btn-primary-hover);
+  }
+
+  .btn.accent {
+   background: var(--orange);
+   border-color: var(--orange);
+   color: #FFFFFF;
+  }
+
+  .btn.accent:hover {
+   background: #DC4E07;
+  }
+
+  .btn.sm {
+   font-size: 11.5px;
+   padding: 5px 9px;
+   border-radius: 7px;
+  }
+
+  .export-opts-inline {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   flex-wrap: wrap;
+   width: 100%;
+  }
+
+  /* Right Custom Color Inspector */
+  .inspector-card {
+   padding: 18px;
+   display: grid;
+   gap: 16px;
+  }
+
+  .insp-head {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 8px;
+   padding-bottom: 12px;
+   border-bottom: 1px solid var(--border);
+  }
+
+  .insp-head h3 {
+   font-size: 15.5px;
+   font-weight: 800;
+   color: var(--text-primary);
+  }
+
+  .insp-sub-title {
+   font-size: 11px;
+   font-weight: 800;
+   text-transform: uppercase;
+   letter-spacing: 0.1em;
+   color: var(--orange);
+   margin-bottom: 8px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+  }
+
+  .color-list {
+   display: grid;
+   gap: 7px;
+  }
+
+  .color-row {
+   display: grid;
+   grid-template-columns: 1fr auto;
+   align-items: center;
+   gap: 10px;
+   padding: 7px 10px;
+   border: 1px solid var(--border);
+   border-radius: 9px;
+   background: var(--surface-muted);
+   transition: border-color 0.15s, background 0.15s;
+  }
+
+  .color-row:hover {
+   border-color: var(--border-strong);
+   background: var(--surface);
+  }
+
+  .color-row-label {
+   display: flex;
+   flex-direction: column;
+  }
+
+  .color-row-label strong {
+   font-size: 12.5px;
+   font-weight: 700;
+   color: var(--text-primary);
+   line-height: 1.25;
+  }
+
+  .color-row-label span {
+   font-size: 10.5px;
+   color: var(--text-secondary);
+  }
+
+  .color-input-pair {
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   background: var(--surface);
+   border: 1px solid var(--border-strong);
+   border-radius: 7px;
+   padding: 3px 6px;
+  }
+
+  .color-input-pair input[type="color"] {
+   width: 24px;
+   height: 22px;
+   border: none;
+   background: transparent;
+   cursor: pointer;
+   padding: 0;
+   border-radius: 4px;
+  }
+
+  .color-input-pair input[type="text"] {
+   width: 68px;
+   border: none;
+   outline: none;
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-primary);
+   text-transform: uppercase;
+   background: transparent;
+  }
+
+  .quick-palette-bar {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 8px;
+   padding: 9px 11px;
+   background: var(--surface-muted);
+   border-radius: 9px;
+   font-size: 11.5px;
+   color: var(--text-secondary);
+   flex-wrap: wrap;
+  }
+
+  .qp-dots {
+   display: flex;
+   gap: 5px;
+   align-items: center;
+  }
+
+  .qp-dot {
+   width: 18px;
+   height: 18px;
+   border-radius: 50%;
+   border: 1.5px solid rgba(148, 163, 184, 0.45);
+   cursor: pointer;
+  }
+
+  .toggle-line {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   font-size: 12px;
+   font-weight: 600;
+   color: var(--text-secondary);
+   gap: 8px;
+  }
+
+  .toggle-line input[type="checkbox"] {
+   width: 16px;
+   height: 16px;
+   accent-color: var(--orange);
+   cursor: pointer;
+  }
+
+  /* =================================================================
        03 / BRAND COLOR ARCHITECTURE (EXACT USER SPEC)
        ================================================================= */
-    .color-arch-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-      box-shadow: var(--shadow-sm);
-    }
-    .proportion-box {
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      margin-bottom: 22px;
-    }
-    .proportion-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 12px;
-    }
-    .proportion-head h3 { font-size: 15px; font-weight: 800; color: var(--text-primary); }
-    .proportion-head p { font-size: 13px; color: var(--text-secondary); }
+  .color-arch-card {
+   background: var(--surface);
+   border: 1px solid var(--border);
+   border-radius: 18px;
+   padding: 28px;
+   box-shadow: var(--shadow-sm);
+  }
 
-    .prop-bar {
-      display: flex;
-      height: 44px;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      font-size: 12px;
-      font-weight: 800;
-    }
-    .prop-60 {
-      width: 60%;
-      background: #F8FAFC;
-      color: #0A2540;
-      display: flex;
-      align-items: center;
-      padding: 0 16px;
-      border-right: 1px solid #E2E8F0;
-    }
-    .prop-30 {
-      width: 30%;
-      background: #0A2540;
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 10px;
-    }
-    .prop-10 {
-      width: 10%;
-      background: #EA580C;
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 6px;
-    }
+  .proportion-box {
+   background: var(--surface-muted);
+   border: 1px solid var(--border);
+   border-radius: 14px;
+   padding: 18px 20px;
+   margin-bottom: 22px;
+  }
 
-    .brand-swatches-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-    .brand-swatch-card {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      background: var(--surface);
-      cursor: pointer;
-      transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
-      display: flex;
-      flex-direction: column;
-    }
-    .brand-swatch-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--orange);
-    }
-    .bsc-top {
-      height: 124px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-    .bsc-copy-pill {
-      align-self: flex-end;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      backdrop-filter: blur(6px);
-    }
-    .bsc-hex {
-      font-family: ui-monospace, monospace;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-    .bsc-body {
-      padding: 16px;
-      display: grid;
-      gap: 10px;
-      flex: 1;
-    }
-    .bsc-role {
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--orange);
-    }
-    .bsc-name {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--text-primary);
-      margin-top: -6px;
-    }
-    .bsc-specs {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      border-top: 1px solid var(--border);
-      padding-top: 10px;
-    }
-    .bsc-spec-box {
-      background: var(--surface-muted);
-      border-radius: 7px;
-      padding: 7px 9px;
-    }
-    .bsc-spec-box .sk {
-      display: block;
-      font-size: 10px;
-      font-weight: 800;
-      color: var(--text-muted);
-      letter-spacing: 0.08em;
-    }
-    .bsc-spec-box .sv {
-      display: block;
-      font-family: ui-monospace, monospace;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-top: 1px;
-    }
+  .proportion-head {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 12px;
+   flex-wrap: wrap;
+   margin-bottom: 12px;
+  }
 
-    /* Extended Dark/Shadow Palette Strip */
-    .ext-strip {
-      margin-top: 18px;
-      padding-top: 16px;
-      border-top: 1px dashed var(--border-strong);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .ext-chips { display: flex; gap: 8px; flex-wrap: wrap; }
-    .ext-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 6px 11px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-primary);
-      cursor: pointer;
-      transition: border-color 0.15s;
-    }
-    .ext-chip:hover { border-color: var(--orange); }
-    .ext-dot {
-      width: 16px; height: 16px; border-radius: 5px;
-      border: 1px solid rgba(0,0,0,0.12);
-    }
+  .proportion-head h3 {
+   font-size: 15px;
+   font-weight: 800;
+   color: var(--text-primary);
+  }
 
-    /* =================================================================
+  .proportion-head p {
+   font-size: 13px;
+   color: var(--text-secondary);
+  }
+
+  .prop-bar {
+   display: flex;
+   height: 44px;
+   border-radius: 10px;
+   overflow: hidden;
+   border: 1px solid var(--border-strong);
+   font-size: 12px;
+   font-weight: 800;
+  }
+
+  .prop-60 {
+   width: 60%;
+   background: #F8FAFC;
+   color: #0A2540;
+   display: flex;
+   align-items: center;
+   padding: 0 16px;
+   border-right: 1px solid #E2E8F0;
+  }
+
+  .prop-30 {
+   width: 30%;
+   background: #0A2540;
+   color: #FFFFFF;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 0 10px;
+  }
+
+  .prop-10 {
+   width: 10%;
+   background: #EA580C;
+   color: #FFFFFF;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 0 6px;
+  }
+
+  .brand-swatches-grid {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 16px;
+  }
+
+  .brand-swatch-card {
+   border: 1px solid var(--border);
+   border-radius: 14px;
+   overflow: hidden;
+   background: var(--surface);
+   cursor: pointer;
+   transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
+   display: flex;
+   flex-direction: column;
+  }
+
+  .brand-swatch-card:hover {
+   transform: translateY(-4px);
+   box-shadow: var(--shadow-md);
+   border-color: var(--orange);
+  }
+
+  .bsc-top {
+   height: 124px;
+   padding: 14px 16px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   position: relative;
+  }
+
+  .bsc-copy-pill {
+   align-self: flex-end;
+   font-size: 11px;
+   font-weight: 700;
+   padding: 4px 10px;
+   border-radius: 999px;
+   backdrop-filter: blur(6px);
+  }
+
+  .bsc-hex {
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 20px;
+   font-weight: 800;
+   letter-spacing: 0.02em;
+  }
+
+  .bsc-body {
+   padding: 16px;
+   display: grid;
+   gap: 10px;
+   flex: 1;
+  }
+
+  .bsc-role {
+   font-size: 11px;
+   font-weight: 800;
+   text-transform: uppercase;
+   letter-spacing: 0.08em;
+   color: var(--orange);
+  }
+
+  .bsc-name {
+   font-size: 17px;
+   font-weight: 800;
+   color: var(--text-primary);
+   margin-top: -6px;
+  }
+
+  .bsc-specs {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 8px;
+   border-top: 1px solid var(--border);
+   padding-top: 10px;
+  }
+
+  .bsc-spec-box {
+   background: var(--surface-muted);
+   border-radius: 7px;
+   padding: 7px 9px;
+  }
+
+  .bsc-spec-box .sk {
+   display: block;
+   font-size: 10px;
+   font-weight: 800;
+   color: var(--text-muted);
+   letter-spacing: 0.08em;
+  }
+
+  .bsc-spec-box .sv {
+   display: block;
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-primary);
+   margin-top: 1px;
+  }
+
+  /* Extended Dark/Shadow Palette Strip */
+  .ext-strip {
+   margin-top: 18px;
+   padding-top: 16px;
+   border-top: 1px dashed var(--border-strong);
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+   flex-wrap: wrap;
+  }
+
+  .ext-chips {
+   display: flex;
+   gap: 8px;
+   flex-wrap: wrap;
+  }
+
+  .ext-chip {
+   display: inline-flex;
+   align-items: center;
+   gap: 8px;
+   background: var(--surface-muted);
+   border: 1px solid var(--border);
+   border-radius: 9px;
+   padding: 6px 11px;
+   font-size: 12px;
+   font-weight: 700;
+   color: var(--text-primary);
+   cursor: pointer;
+   transition: border-color 0.15s;
+  }
+
+  .ext-chip:hover {
+   border-color: var(--orange);
+  }
+
+  .ext-dot {
+   width: 16px;
+   height: 16px;
+   border-radius: 5px;
+   border: 1px solid rgba(0, 0, 0, 0.12);
+  }
+
+  /* =================================================================
+       04 / BRAND TYPOGRAPHY & LIVE FONT PLAYGROUND
+       ================================================================= */
+  .fonts-grid {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 16px;
+  }
+
+  .font-card {
+   background: var(--surface);
+   border: 1px solid var(--border);
+   border-radius: var(--radius);
+   padding: 20px;
+   box-shadow: var(--shadow-sm);
+   display: flex;
+   flex-direction: column;
+   gap: 14px;
+  }
+
+  .font-card-head {
+   display: flex;
+   align-items: flex-start;
+   justify-content: space-between;
+   gap: 10px;
+   padding-bottom: 12px;
+   border-bottom: 1px solid var(--border);
+  }
+
+  .font-role {
+   font-size: 10.5px;
+   font-weight: 800;
+   text-transform: uppercase;
+   letter-spacing: 0.08em;
+   color: var(--orange);
+   display: block;
+   margin-bottom: 3px;
+  }
+
+  .font-name {
+   font-size: 20px;
+   font-weight: 800;
+   color: var(--text-primary);
+   line-height: 1.2;
+  }
+
+  .font-usage {
+   font-size: 12.5px;
+   color: var(--text-secondary);
+   margin-top: 4px;
+  }
+
+  .font-controls-bar {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 8px;
+   flex-wrap: wrap;
+  }
+
+  .font-weight-pills {
+   display: inline-flex;
+   flex-wrap: wrap;
+   gap: 4px;
+  }
+
+  .fw-pill {
+   border: 1px solid var(--border-strong);
+   background: var(--surface-muted);
+   color: var(--text-secondary);
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11px;
+   font-weight: 700;
+   padding: 3px 7px;
+   border-radius: 6px;
+   cursor: pointer;
+   transition: all 0.14s ease;
+  }
+
+  .fw-pill:hover {
+   border-color: var(--orange);
+   color: var(--text-primary);
+  }
+
+  .fw-pill.active {
+   background: var(--tab-active-bg);
+   border-color: var(--tab-active-bg);
+   color: #FFFFFF;
+  }
+
+  .font-tester-box {
+   width: 100%;
+   min-height: 112px;
+   background: var(--surface-muted);
+   border: 1px solid var(--border);
+   border-radius: 10px;
+   padding: 14px;
+   color: var(--text-primary);
+   line-height: 1.45;
+   resize: vertical;
+   outline: none;
+   transition: border-color 0.16s ease, background-color 0.16s ease;
+  }
+
+  .font-tester-box:focus {
+   border-color: var(--orange);
+   background: var(--surface);
+  }
+
+  .font-specimen-strip {
+   font-size: 12px;
+   color: var(--text-muted);
+   border-top: 1px dashed var(--border);
+   padding-top: 10px;
+   word-break: break-word;
+  }
+
+  .font-size-inline {
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   font-size: 11px;
+   font-weight: 700;
+   color: var(--text-secondary);
+  }
+
+  .font-size-inline .range-slider {
+   width: 72px;
+  }
+
+  /* =================================================================
        CODE MODAL (SVG + DARK/LIGHT CSS)
        ================================================================= */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(6, 19, 34, 0.72);
-      backdrop-filter: blur(5px);
-      z-index: 200;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      background: #0B1324;
-      color: #F1F5F9;
-      border: 1px solid #243554;
-      border-radius: 16px;
-      width: 100%;
-      max-width: 860px;
-      max-height: 86vh;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-lg);
-      overflow: hidden;
-    }
-    .modal-head {
-      padding: 14px 18px;
-      border-bottom: 1px solid #1E2E4A;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      background: #080F1D;
-    }
-    .modal-tabs { display: flex; gap: 6px; }
-    .mtab {
-      background: #162238;
-      border: 1px solid #27395A;
-      color: #CBD5E1;
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      padding: 6px 13px;
-      border-radius: 7px;
-      cursor: pointer;
-    }
-    .mtab.active { background: var(--orange); border-color: var(--orange); color: #FFFFFF; }
-    .modal-code-wrap {
-      padding: 16px 18px;
-      overflow: auto;
-      flex: 1;
-    }
-    .modal-code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12px;
-      line-height: 1.6;
-      color: #93C5FD;
-      white-space: pre-wrap;
-      word-break: break-all;
-    }
-    .modal-foot {
-      padding: 12px 18px;
-      border-top: 1px solid #1E2E4A;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      background: #080F1D;
-      flex-wrap: wrap;
-    }
+  .modal-backdrop {
+   position: fixed;
+   inset: 0;
+   background: rgba(6, 19, 34, 0.72);
+   backdrop-filter: blur(5px);
+   z-index: 200;
+   display: none;
+   align-items: center;
+   justify-content: center;
+   padding: 16px;
+  }
 
-    /* Toast */
-    #toast {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #0A2540;
-      color: #FFFFFF;
-      border: 1px solid #19304A;
-      border-left: 4px solid var(--orange);
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 700;
-      box-shadow: var(--shadow-lg);
-      opacity: 0;
-      transform: translateY(12px);
-      pointer-events: none;
-      transition: all 0.22s;
-      z-index: 300;
-    }
-    #toast.show { opacity: 1; transform: translateY(0); }
+  .modal-backdrop.open {
+   display: flex;
+  }
 
-    footer {
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      padding: 22px 24px;
-      text-align: center;
-      font-size: 12.5px;
-      color: var(--text-secondary);
-    }
+  .modal-box {
+   background: #0B1324;
+   color: #F1F5F9;
+   border: 1px solid #243554;
+   border-radius: 16px;
+   width: 100%;
+   max-width: 860px;
+   max-height: 86vh;
+   display: flex;
+   flex-direction: column;
+   box-shadow: var(--shadow-lg);
+   overflow: hidden;
+  }
 
-    @media (max-width: 1020px) {
-      .studio-grid { grid-template-columns: 1fr; }
-      .brand-swatches-grid { grid-template-columns: repeat(2, 1fr); }
-    }
+  .modal-head {
+   padding: 14px 18px;
+   border-bottom: 1px solid #1E2E4A;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+   flex-wrap: wrap;
+   background: #080F1D;
+  }
 
-    @media (max-width: 860px) {
-      .nav-links { display: none; }
-      .hamburger-btn { display: inline-flex; }
-      .nav-divider, .nav-badge { display: none; }
-    }
+  .modal-tabs {
+   display: flex;
+   gap: 6px;
+  }
 
-    @media (max-width: 640px) {
-      .topbar-inner { padding: 10px 14px; }
-      .nav-brand svg { height: 28px; }
-      .wrap { padding: 18px 12px 48px; gap: 32px; }
+  .mtab {
+   background: #162238;
+   border: 1px solid #27395A;
+   color: #CBD5E1;
+   font-family: inherit;
+   font-size: 12.5px;
+   font-weight: 700;
+   padding: 6px 13px;
+   border-radius: 7px;
+   cursor: pointer;
+  }
 
-      /* Mobile-friendly 2 Logo Variants in 1 Row */
-      .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-      .variant-stage {
-        height: 102px;
-        padding: 16px 12px;
-      }
-      .variant-stage svg { max-height: 54px; }
-      .variant-tag {
-        top: 6px;
-        left: 6px;
-        font-size: 9px;
-        padding: 2px 6px;
-      }
-      .variant-body {
-        padding: 9px 10px 10px;
-        gap: 8px;
-      }
-      .variant-title-row h4 { font-size: 12.5px; line-height: 1.25; }
-      .variant-title-row span { font-size: 10px; }
-      .variant-actions {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 4px;
-      }
-      .variant-actions .btn.sm {
-        padding: 6px 4px;
-        font-size: 11px;
-      }
+  .mtab.active {
+   background: var(--orange);
+   border-color: var(--orange);
+   color: #FFFFFF;
+  }
 
-      .variants-toolbar { padding: 10px 12px; }
-      .gallery-export-settings { width: 100%; }
-      .gallery-export-settings .select-clean { flex: 1; min-width: 115px; }
+  .modal-code-wrap {
+   padding: 16px 18px;
+   overflow: auto;
+   flex: 1;
+  }
 
-      .preview-canvas {
-        min-height: 240px;
-        padding: 38px 20px 44px;
-      }
-      .color-arch-card { padding: 18px 14px; }
-      .brand-swatches-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-      .bsc-top { height: 96px; padding: 10px 12px; }
-      .bsc-hex { font-size: 16px; }
-      .bsc-body { padding: 12px; }
-      .bsc-name { font-size: 14.5px; }
-      .bsc-specs { grid-template-columns: 1fr; gap: 5px; }
-      .prop-10 { font-size: 10.5px; }
-    }
+  .modal-code {
+   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+   font-size: 12px;
+   line-height: 1.6;
+   color: #93C5FD;
+   white-space: pre-wrap;
+   word-break: break-all;
+  }
 
-    @media (max-width: 360px) {
-      .brand-swatches-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  .modal-foot {
+   padding: 12px 18px;
+   border-top: 1px solid #1E2E4A;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 10px;
+   background: #080F1D;
+   flex-wrap: wrap;
+  }
+
+  /* Toast */
+  #toast {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background: #0A2540;
+   color: #FFFFFF;
+   border: 1px solid #19304A;
+   border-left: 4px solid var(--orange);
+   padding: 11px 18px;
+   border-radius: 10px;
+   font-size: 13px;
+   font-weight: 700;
+   box-shadow: var(--shadow-lg);
+   opacity: 0;
+   transform: translateY(12px);
+   pointer-events: none;
+   transition: all 0.22s;
+   z-index: 300;
+  }
+
+  #toast.show {
+   opacity: 1;
+   transform: translateY(0);
+  }
+
+  footer {
+   border-top: 1px solid var(--border);
+   background: var(--surface);
+   padding: 22px 24px;
+   text-align: center;
+   font-size: 12.5px;
+   color: var(--text-secondary);
+  }
+
+  @media (max-width: 1020px) {
+   .studio-grid {
+    grid-template-columns: 1fr;
+   }
+
+   .brand-swatches-grid {
+    grid-template-columns: repeat(2, 1fr);
+   }
+
+   .fonts-grid {
+    grid-template-columns: 1fr;
+   }
+  }
+
+  @media (max-width: 860px) {
+   .nav-links {
+    display: none;
+   }
+
+   .hamburger-btn {
+    display: inline-flex;
+   }
+
+   .nav-divider,
+   .nav-badge {
+    display: none;
+   }
+
+   /* Mobile: Theme switcher sits right next to hamburger on its left side */
+   .theme-switcher {
+    margin-right: 0;
+    margin-left: auto;
+   }
+  }
+
+  @media (max-width: 640px) {
+   .topbar-inner {
+    padding: 10px 14px;
+    gap: 8px;
+   }
+
+   .nav-brand svg {
+    height: 26px;
+   }
+
+   .wrap {
+    padding: 18px 12px 48px;
+    gap: 32px;
+   }
+
+   /* Mobile-friendly 2 Logo Variants in 1 Row */
+   .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+   }
+
+   .variant-stage {
+    height: 102px;
+    padding: 16px 12px;
+   }
+
+   .variant-stage svg {
+    max-height: 54px;
+   }
+
+   .variant-tag {
+    top: 6px;
+    left: 6px;
+    font-size: 9px;
+    padding: 2px 6px;
+   }
+
+   .variant-body {
+    padding: 9px 10px 10px;
+    gap: 8px;
+   }
+
+   .variant-title-row h4 {
+    font-size: 12.5px;
+    line-height: 1.25;
+   }
+
+   .variant-title-row span {
+    font-size: 10px;
+   }
+
+   .variant-actions {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
+   }
+
+   .variant-actions .btn.sm {
+    padding: 6px 4px;
+    font-size: 11px;
+   }
+
+   .variants-toolbar {
+    padding: 12px;
+   }
+
+   .gallery-export-settings {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+   }
+
+   .slider-control {
+    width: 100%;
+    justify-content: space-between;
+   }
+
+   .range-slider {
+    flex: 1;
+    width: auto;
+    min-width: 80px;
+   }
+
+   .preview-canvas {
+    min-height: 250px;
+    padding: 32px 18px 48px;
+   }
+
+   .color-arch-card {
+    padding: 18px 14px;
+   }
+
+   .brand-swatches-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+   }
+
+   .bsc-top {
+    height: 96px;
+    padding: 10px 12px;
+   }
+
+   .bsc-hex {
+    font-size: 16px;
+   }
+
+   .bsc-body {
+    padding: 12px;
+   }
+
+   .bsc-name {
+    font-size: 14.5px;
+   }
+
+   .bsc-specs {
+    grid-template-columns: 1fr;
+    gap: 5px;
+   }
+
+   .prop-10 {
+    font-size: 10.5px;
+   }
+  }
+
+  @media (max-width: 360px) {
+   .brand-swatches-grid {
+    grid-template-columns: 1fr;
+   }
+  }
+ </style>
 </head>
+
 <body>
 
-<!-- TOP NAVIGATION -->
-<header class="topbar">
+ <!-- TOP NAVIGATION -->
+ <header class="topbar">
   <div class="topbar-inner">
-    <div class="topbar-left">
-      <a href="#" class="nav-brand" aria-label="R Alam Enterprise Home">
-        <div id="navLogoHost"></div>
-        <div class="nav-divider"></div>
-        <span class="nav-badge">Official Logo Package</span>
-      </a>
+   <div class="topbar-left">
+    <a href="#" class="nav-brand" aria-label="R Alam Enterprise Home">
+     <div id="navLogoHost"></div>
+     <div class="nav-divider"></div>
+     <span class="nav-badge">Official Logo Package</span>
+    </a>
+   </div>
 
-      <!-- Left-Side Light / Dark / System Mode Icons -->
-      <div class="theme-switcher" role="group" aria-label="Theme Mode">
-        <button type="button" class="theme-btn" data-theme-opt="light" title="Light Mode" aria-label="Light Mode" onclick="setUiTheme('light')">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
-        </button>
-        <button type="button" class="theme-btn" data-theme-opt="dark" title="Dark Mode" aria-label="Dark Mode" onclick="setUiTheme('dark')">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button type="button" class="theme-btn" data-theme-opt="system" title="Follow System Theme" aria-label="Follow System Theme" onclick="setUiTheme('system')">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Desktop Links -->
-    <nav class="nav-links" aria-label="Primary Navigation">
-      <a href="#variants">01 / Variants</a>
-      <a href="#studio">02 / Logo Studio</a>
-      <a href="#colors">03 / Brand Colors</a>
-      <button type="button" class="btn primary sm" onclick="openCodeModal('svg')">⚡ Get SVG &amp; CSS Code</button>
-    </nav>
-
-    <!-- Mobile Hamburger Menu Button -->
-    <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" onclick="toggleMobileMenu()">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-        <line x1="3" y1="7" x2="21" y2="7"></line>
-        <line x1="3" y1="12" x2="21" y2="12"></line>
-        <line x1="3" y1="17" x2="21" y2="17"></line>
-      </svg>
+   <!-- Theme Mode Switcher (Desktop: beside brand | Mobile: left side of hamburger) -->
+   <div class="theme-switcher" role="group" aria-label="Theme Mode">
+    <button type="button" class="theme-btn" data-theme-opt="light" title="Light Mode" aria-label="Light Mode" onclick="setUiTheme('light')">
+     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <circle cx="12" cy="12" r="4" />
+      <line x1="12" y1="2" x2="12" y2="4" />
+      <line x1="12" y1="20" x2="12" y2="22" />
+      <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" />
+      <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+      <line x1="2" y1="12" x2="4" y2="12" />
+      <line x1="20" y1="12" x2="22" y2="12" />
+      <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" />
+      <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+     </svg>
     </button>
+    <button type="button" class="theme-btn" data-theme-opt="dark" title="Dark Mode" aria-label="Dark Mode" onclick="setUiTheme('dark')">
+     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+     </svg>
+    </button>
+    <button type="button" class="theme-btn" data-theme-opt="system" title="Follow System Theme" aria-label="Follow System Theme" onclick="setUiTheme('system')">
+     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="3" width="20" height="14" rx="2" />
+      <line x1="8" y1="21" x2="16" y2="21" />
+      <line x1="12" y1="17" x2="12" y2="21" />
+     </svg>
+    </button>
+   </div>
+
+   <!-- Desktop Links -->
+   <nav class="nav-links" aria-label="Primary Navigation">
+    <a href="#variants">01 / Variants</a>
+    <a href="#studio">02 / Logo Studio</a>
+    <a href="#colors">03 / Brand Colors</a>
+    <a href="#fonts">04 / Fonts</a>
+    <button type="button" class="btn primary sm" onclick="openCodeModal('svg')">⚡ Get SVG &amp; CSS Code</button>
+   </nav>
+
+   <!-- Mobile Hamburger Menu Button -->
+   <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open Navigation Menu" aria-expanded="false" onclick="toggleMobileMenu()">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+     <line x1="3" y1="7" x2="21" y2="7"></line>
+     <line x1="3" y1="12" x2="21" y2="12"></line>
+     <line x1="3" y1="17" x2="21" y2="17"></line>
+    </svg>
+   </button>
   </div>
 
   <!-- Mobile Dropdown Menu -->
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
-    <a href="#variants" onclick="closeMobileMenu()">01 / Ready-to-Download Variants</a>
-    <a href="#studio" onclick="closeMobileMenu()">02 / Interactive Logo Studio</a>
-    <a href="#colors" onclick="closeMobileMenu()">03 / Brand Color Architecture</a>
-    <button type="button" class="btn primary" style="width:100%; margin-top:4px;" onclick="closeMobileMenu(); openCodeModal('svg')">⚡ Get SVG &amp; CSS Code</button>
+   <a href="#variants" onclick="closeMobileMenu()">01 / Ready-to-Download Variants</a>
+   <a href="#studio" onclick="closeMobileMenu()">02 / Interactive Logo Studio</a>
+   <a href="#colors" onclick="closeMobileMenu()">03 / Brand Color Architecture</a>
+   <a href="#fonts" onclick="closeMobileMenu()">04 / Brand Fonts Playground</a>
+   <button type="button" class="btn primary" style="width:100%; margin-top:4px;" onclick="closeMobileMenu(); openCodeModal('svg')">⚡ Get SVG &amp; CSS Code</button>
   </nav>
-</header>
+ </header>
 
-<main class="wrap">
+ <main class="wrap">
 
   <!-- =================================================================
        01 / READY-TO-DOWNLOAD PRODUCTION VARIANT GALLERY
        ================================================================= -->
   <section id="variants">
-    <div class="sec-head">
-      <div>
-        <span class="sec-eyebrow">01 / Ready-to-Download Variants</span>
-        <h1 class="sec-title">Complete Color &amp; Surface Variant Kit</h1>
-        <p class="sec-desc">Every official variation for light headers, dark footers, orange banners, rubber seals, photo watermarks, and black-and-white tender documents. Click any preview to load it into the studio.</p>
-      </div>
-      <div class="seg-tabs" id="galleryLockupTabs">
-        <button class="seg-tab active" data-glockup="horizontal" onclick="setGalleryLockup('horizontal')">Symbol + Text</button>
-        <button class="seg-tab" data-glockup="symbol" onclick="setGalleryLockup('symbol')">Symbol Only</button>
-        <button class="seg-tab" data-glockup="stacked" onclick="setGalleryLockup('stacked')">Stacked</button>
-      </div>
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow">01 / Ready-to-Download Variants</span>
+     <h1 class="sec-title">Complete Color &amp; Surface Variant Kit</h1>
+     <p class="sec-desc">Every official variation for light headers, dark footers, orange banners, rubber seals, photo watermarks, and black-and-white tender documents. Click any preview to load it into the studio.</p>
     </div>
-
-    <!-- Export Settings Bar for Ready-to-Download Variants -->
-    <div class="variants-toolbar">
-      <span class="toolbar-lbl">Export Settings:</span>
-      <div class="gallery-export-settings">
-        <select id="gallerySizeSelect" class="select-clean" title="PNG / JPG Export Width">
-          <option value="1000">1000 px (Web)</option>
-          <option value="2000" selected>2000 px (HD)</option>
-          <option value="4000">4000 px (Print 4K)</option>
-          <option value="512">512 px (Icon/DP)</option>
-        </select>
-        <select id="galleryPadSelect" class="select-clean" title="Safe Padding around SVG / PNG / JPG">
-          <option value="0" selected>Pad: 0%</option>
-          <option value="10">Pad: 10%</option>
-          <option value="20">Pad: 20%</option>
-          <option value="30">Pad: 30%</option>
-          <option value="40">Pad: 40%</option>
-          <option value="50">Pad: 50%</option>
-          <option value="60">Pad: 60%</option>
-          <option value="70">Pad: 70%</option>
-          <option value="80">Pad: 80%</option>
-          <option value="90">Pad: 90%</option>
-          <option value="100">Pad: 100%</option>
-        </select>
-        <label class="check-pill" for="galleryPngTransparent">
-          <input type="checkbox" id="galleryPngTransparent" checked>
-          <span>PNG Transparent</span>
-        </label>
-      </div>
+    <div class="seg-tabs" id="galleryLockupTabs">
+     <button class="seg-tab active" data-glockup="horizontal" onclick="setGalleryLockup('horizontal')">Symbol + Text</button>
+     <button class="seg-tab" data-glockup="symbol" onclick="setGalleryLockup('symbol')">Symbol Only</button>
+     <button class="seg-tab" data-glockup="stacked" onclick="setGalleryLockup('stacked')">Stacked</button>
     </div>
+   </div>
 
-    <div class="gallery-grid" id="variantGallery"></div>
+   <!-- Export Settings Bar for Ready-to-Download Variants (Size & Pad Sliders) -->
+   <div class="variants-toolbar">
+    <span class="toolbar-lbl">Export Settings:</span>
+    <div class="gallery-export-settings">
+     <div class="slider-control" title="PNG / JPG Export Width (50px to 4000px)">
+      <div class="slider-meta">
+       <span class="slider-label">Size</span>
+       <span class="slider-val" id="gallerySizeVal">250 px</span>
+      </div>
+      <input type="range" id="gallerySizeRange" class="range-slider" min="50" max="4000" step="50" value="250" oninput="onGallerySizeSlide(this.value)">
+     </div>
+
+     <div class="slider-control" title="Safe Padding around SVG / PNG / JPG (0% to 100%)">
+      <div class="slider-meta">
+       <span class="slider-label">Pad</span>
+       <span class="slider-val pad-val" id="galleryPadVal">0%</span>
+      </div>
+      <input type="range" id="galleryPadRange" class="range-slider" min="0" max="100" step="1" value="0" oninput="onGalleryPadSlide(this.value)">
+     </div>
+    </div>
+   </div>
+
+   <div class="gallery-grid" id="variantGallery"></div>
   </section>
 
   <!-- =================================================================
        02 / INTERACTIVE LOGO PACKAGE STUDIO
        ================================================================= -->
   <section id="studio">
-    <div class="sec-head">
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow">02 / Interactive Logo Package</span>
+     <h2 class="sec-title">R ALAM ENTERPRISE — Production Logo Studio</h2>
+     <p class="sec-desc">Download finalized 100% outlined vector files with clean semantic IDs &amp; Dark/Light CSS classes. Customize any part of the symbol or wordmark and export instantly as SVG, Code, PNG, or JPG.</p>
+    </div>
+   </div>
+
+   <div class="studio-grid">
+
+    <!-- LEFT: LIVE PREVIEW STAGE & EXPORT BAR -->
+    <div class="card stage-card">
+
+     <!-- Lockup Switcher & Background Swatches -->
+     <div class="stage-top">
+      <div class="seg-tabs" id="lockupTabs">
+       <button class="seg-tab active" data-lockup="horizontal" onclick="setLockup('horizontal')">Symbol + Text</button>
+       <button class="seg-tab" data-lockup="symbol" onclick="setLockup('symbol')">Symbol Only</button>
+       <button class="seg-tab" data-lockup="stacked" onclick="setLockup('stacked')">Stacked</button>
+      </div>
+
+      <div class="bg-strip">
+       <span class="bg-lbl">Surface:</span>
+       <div class="bg-chip active" style="background:#F8FAFC;" title="Ice Architectural (#F8FAFC)" onclick="setSurface('#F8FAFC', this)"></div>
+       <div class="bg-chip" style="background:#FFFFFF;" title="Pure White (#FFFFFF)" onclick="setSurface('#FFFFFF', this)"></div>
+       <div class="bg-chip" style="background:#0A2540;" title="Maritime Navy (#0A2540)" onclick="setSurface('#0A2540', this)"></div>
+       <div class="bg-chip" style="background:#0F172A;" title="Obsidian Slate (#0F172A)" onclick="setSurface('#0F172A', this)"></div>
+       <div class="bg-chip" style="background:#EA580C;" title="Signal Orange (#EA580C)" onclick="setSurface('#EA580C', this)"></div>
+       <div class="bg-chip checker-bg" title="Transparent Checkerboard" onclick="setSurface('transparent', this)"></div>
+       <input type="color" id="customSurfacePicker" value="#F8FAFC" title="Custom Surface Color" style="width:24px;height:24px;border:1px solid #CBD5E1;border-radius:6px;cursor:pointer;" oninput="setSurface(this.value, null)">
+      </div>
+     </div>
+
+     <!-- Curated Color Presets -->
+     <div class="preset-strip" id="presetStrip">
+      <button class="preset-pill active" data-preset="light" onclick="applyPreset('light')"><span class="pdot" style="background:#0A2540;"></span>Light (Primary)</button>
+      <button class="preset-pill" data-preset="dark" onclick="applyPreset('dark')"><span class="pdot" style="background:#F8FAFC;"></span>Dark Navy</button>
+      <button class="preset-pill" data-preset="darkSlate" onclick="applyPreset('darkSlate')"><span class="pdot" style="background:#0F172A;"></span>Dark Slate</button>
+      <button class="preset-pill" data-preset="onOrange" onclick="applyPreset('onOrange')"><span class="pdot" style="background:#EA580C;"></span>On Orange</button>
+      <button class="preset-pill" data-preset="monoNavy" onclick="applyPreset('monoNavy')"><span class="pdot" style="background:#1E3A5F;"></span>Mono Navy</button>
+      <button class="preset-pill" data-preset="monoBlack" onclick="applyPreset('monoBlack')"><span class="pdot" style="background:#000000;"></span>Mono Black</button>
+      <button class="preset-pill" data-preset="monoWhite" onclick="applyPreset('monoWhite')"><span class="pdot" style="background:#FFFFFF;"></span>Mono White</button>
+      <button class="preset-pill" data-preset="grayscale" onclick="applyPreset('grayscale')"><span class="pdot" style="background:#64748B;"></span>Grayscale</button>
+     </div>
+
+     <!-- Live Stage -->
+     <div class="preview-canvas" id="previewCanvas">
+      <div class="preview-host" id="previewHost"></div>
+      <div class="canvas-meta">
+       <div class="meta-badge mono" id="stageMetaLeft">ViewBox: 0 0 320.13 96</div>
+       <div class="meta-badge mono" id="stageMetaRight"><strong>✓ 100% Outlined</strong> · Semantic IDs &amp; Classes</div>
+      </div>
+     </div>
+
+     <!-- Primary Download & Export Bar -->
+     <div class="export-bar">
+      <div class="export-bar-row">
+       <div class="export-btns">
+        <button class="btn primary" onclick="downloadCurrent('svg')">⬇ Download SVG</button>
+        <button class="btn accent" onclick="downloadCurrent('png')">⬇ PNG</button>
+        <button class="btn" onclick="downloadCurrent('jpg')">⬇ JPG</button>
+        <button class="btn" onclick="openCodeModal('svg')">&lt;/&gt; Code</button>
+       </div>
+      </div>
+
+      <div class="export-opts-inline">
+       <div class="slider-control" title="PNG / JPG Export Width (50px to 4000px)">
+        <div class="slider-meta">
+         <span class="slider-label">Size</span>
+         <span class="slider-val" id="rasterSizeVal">250 px</span>
+        </div>
+        <input type="range" id="rasterSizeRange" class="range-slider" min="50" max="4000" step="50" value="250" oninput="onStudioSizeSlide(this.value)">
+       </div>
+
+       <div class="slider-control" title="Safe Padding around SVG / PNG / JPG (0% to 100%)">
+        <div class="slider-meta">
+         <span class="slider-label">Pad</span>
+         <span class="slider-val pad-val" id="exportPadVal">0%</span>
+        </div>
+        <input type="range" id="exportPadRange" class="range-slider" min="0" max="100" step="1" value="0" oninput="onStudioPadSlide(this.value)">
+       </div>
+      </div>
+     </div>
+    </div>
+
+    <!-- RIGHT: GRANULAR CUSTOM COLOR STUDIO -->
+    <aside class="card inspector-card">
+     <div class="insp-head">
       <div>
-        <span class="sec-eyebrow">02 / Interactive Logo Package</span>
-        <h2 class="sec-title">R ALAM ENTERPRISE — Production Logo Studio</h2>
-        <p class="sec-desc">Download finalized 100% outlined vector files with clean semantic IDs &amp; Dark/Light CSS classes. Customize any part of the symbol or wordmark and export instantly as SVG, Code, PNG, or JPG.</p>
+       <h3>Custom Color Studio</h3>
+       <span style="font-size:11.5px; color:var(--text-secondary);">Every symbol part &amp; both text lines editable</span>
       </div>
-    </div>
+      <button class="btn sm" onclick="resetCurrentPreset()">↺ Reset</button>
+     </div>
 
-    <div class="studio-grid">
-
-      <!-- LEFT: LIVE PREVIEW STAGE & EXPORT BAR -->
-      <div class="card stage-card">
-
-        <!-- Lockup Switcher & Background Swatches -->
-        <div class="stage-top">
-          <div class="seg-tabs" id="lockupTabs">
-            <button class="seg-tab active" data-lockup="horizontal" onclick="setLockup('horizontal')">Symbol + Text</button>
-            <button class="seg-tab" data-lockup="symbol" onclick="setLockup('symbol')">Symbol Only</button>
-            <button class="seg-tab" data-lockup="stacked" onclick="setLockup('stacked')">Stacked</button>
-          </div>
-
-          <div class="bg-strip">
-            <span class="bg-lbl">Surface:</span>
-            <div class="bg-chip active" style="background:#F8FAFC;" title="Ice Architectural (#F8FAFC)" onclick="setSurface('#F8FAFC', this)"></div>
-            <div class="bg-chip" style="background:#FFFFFF;" title="Pure White (#FFFFFF)" onclick="setSurface('#FFFFFF', this)"></div>
-            <div class="bg-chip" style="background:#0A2540;" title="Maritime Navy (#0A2540)" onclick="setSurface('#0A2540', this)"></div>
-            <div class="bg-chip" style="background:#0F172A;" title="Obsidian Slate (#0F172A)" onclick="setSurface('#0F172A', this)"></div>
-            <div class="bg-chip" style="background:#EA580C;" title="Signal Orange (#EA580C)" onclick="setSurface('#EA580C', this)"></div>
-            <div class="bg-chip checker-bg" title="Transparent Checkerboard" onclick="setSurface('transparent', this)"></div>
-            <input type="color" id="customSurfacePicker" value="#F8FAFC" title="Custom Surface Color" style="width:24px;height:24px;border:1px solid #CBD5E1;border-radius:6px;cursor:pointer;" oninput="setSurface(this.value, null)">
-          </div>
-        </div>
-
-        <!-- Curated Color Presets -->
-        <div class="preset-strip" id="presetStrip">
-          <button class="preset-pill active" data-preset="light" onclick="applyPreset('light')"><span class="pdot" style="background:#0A2540;"></span>Light (Primary)</button>
-          <button class="preset-pill" data-preset="dark" onclick="applyPreset('dark')"><span class="pdot" style="background:#F8FAFC;"></span>Dark Navy</button>
-          <button class="preset-pill" data-preset="darkSlate" onclick="applyPreset('darkSlate')"><span class="pdot" style="background:#0F172A;"></span>Dark Slate</button>
-          <button class="preset-pill" data-preset="onOrange" onclick="applyPreset('onOrange')"><span class="pdot" style="background:#EA580C;"></span>On Orange</button>
-          <button class="preset-pill" data-preset="monoNavy" onclick="applyPreset('monoNavy')"><span class="pdot" style="background:#1E3A5F;"></span>Mono Navy</button>
-          <button class="preset-pill" data-preset="monoBlack" onclick="applyPreset('monoBlack')"><span class="pdot" style="background:#000000;"></span>Mono Black</button>
-          <button class="preset-pill" data-preset="monoWhite" onclick="applyPreset('monoWhite')"><span class="pdot" style="background:#FFFFFF;"></span>Mono White</button>
-          <button class="preset-pill" data-preset="grayscale" onclick="applyPreset('grayscale')"><span class="pdot" style="background:#64748B;"></span>Grayscale</button>
-        </div>
-
-        <!-- Live Stage -->
-        <div class="preview-canvas" id="previewCanvas">
-          <div class="preview-host" id="previewHost"></div>
-          <div class="canvas-meta">
-            <div class="meta-badge mono" id="stageMetaLeft">ViewBox: 0 0 320.13 96</div>
-            <div class="meta-badge mono" id="stageMetaRight"><strong>✓ 100% Outlined</strong> · Semantic IDs &amp; Classes</div>
-          </div>
-        </div>
-
-        <!-- Primary Download & Export Bar -->
-        <div class="export-bar">
-          <div class="export-btns">
-            <button class="btn primary" onclick="downloadCurrent('svg')">⬇ Download SVG</button>
-            <button class="btn accent" onclick="downloadCurrent('png')">⬇ PNG</button>
-            <button class="btn" onclick="downloadCurrent('jpg')">⬇ JPG</button>
-            <button class="btn" onclick="openCodeModal('svg')">&lt;/&gt; Code</button>
-          </div>
-
-          <div class="export-opts-inline">
-            <select id="rasterSizeSelect" class="select-clean" title="PNG / JPG Export Width">
-              <option value="1000">1000 px (Web)</option>
-              <option value="2000" selected>2000 px (HD)</option>
-              <option value="4000">4000 px (Print 4K)</option>
-              <option value="512">512 px (Icon/DP)</option>
-            </select>
-            <select id="exportPadSelect" class="select-clean" title="Safe Padding around SVG / PNG / JPG" onchange="renderStage()">
-              <option value="0" selected>Pad: 0%</option>
-              <option value="10">Pad: 10%</option>
-              <option value="20">Pad: 20%</option>
-              <option value="30">Pad: 30%</option>
-              <option value="40">Pad: 40%</option>
-              <option value="50">Pad: 50%</option>
-              <option value="60">Pad: 60%</option>
-              <option value="70">Pad: 70%</option>
-              <option value="80">Pad: 80%</option>
-              <option value="90">Pad: 90%</option>
-              <option value="100">Pad: 100%</option>
-            </select>
-          </div>
-        </div>
+     <!-- Quick Brand Swatch Helper -->
+     <div class="quick-palette-bar">
+      <span>Active Brand Chips:</span>
+      <div class="qp-dots">
+       <div class="qp-dot" style="background:#0A2540;" title="Copy #0A2540" onclick="copyText('#0A2540','Maritime Navy #0A2540 copied!')"></div>
+       <div class="qp-dot" style="background:#EA580C;" title="Copy #EA580C" onclick="copyText('#EA580C','Signal Orange #EA580C copied!')"></div>
+       <div class="qp-dot" style="background:#9A3412;" title="Copy #9A3412" onclick="copyText('#9A3412','Bow Shadow #9A3412 copied!')"></div>
+       <div class="qp-dot" style="background:#475569;" title="Copy #475569" onclick="copyText('#475569','Steel Gray #475569 copied!')"></div>
+       <div class="qp-dot" style="background:#94A3B8;" title="Copy #94A3B8" onclick="copyText('#94A3B8','Dark Steel #94A3B8 copied!')"></div>
+       <div class="qp-dot" style="background:#F8FAFC;" title="Copy #F8FAFC" onclick="copyText('#F8FAFC','Ice White #F8FAFC copied!')"></div>
       </div>
+     </div>
 
-      <!-- RIGHT: GRANULAR CUSTOM COLOR STUDIO -->
-      <aside class="card inspector-card">
-        <div class="insp-head">
-          <div>
-            <h3>Custom Color Studio</h3>
-            <span style="font-size:11.5px; color:var(--text-secondary);">Every symbol part &amp; both text lines editable</span>
-          </div>
-          <button class="btn sm" onclick="resetCurrentPreset()">↺ Reset</button>
+     <!-- Wordmark Colors (Hidden in Symbol Only mode) -->
+     <div id="wordmarkColorSection">
+      <div class="insp-sub-title">
+       <span>Wordmark Typography</span>
+       <span class="mono" style="color:var(--text-muted); font-size:10px;">#wordmark</span>
+      </div>
+      <div class="color-list">
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Top Text — R ALAM</strong>
+         <span class="mono">#wordmark-primary</span>
         </div>
-
-        <!-- Quick Brand Swatch Helper -->
-        <div class="quick-palette-bar">
-          <span>Active Brand Chips:</span>
-          <div class="qp-dots">
-            <div class="qp-dot" style="background:#0A2540;" title="Copy #0A2540" onclick="copyText('#0A2540','Maritime Navy #0A2540 copied!')"></div>
-            <div class="qp-dot" style="background:#EA580C;" title="Copy #EA580C" onclick="copyText('#EA580C','Signal Orange #EA580C copied!')"></div>
-            <div class="qp-dot" style="background:#9A3412;" title="Copy #9A3412" onclick="copyText('#9A3412','Bow Shadow #9A3412 copied!')"></div>
-            <div class="qp-dot" style="background:#475569;" title="Copy #475569" onclick="copyText('#475569','Steel Gray #475569 copied!')"></div>
-            <div class="qp-dot" style="background:#94A3B8;" title="Copy #94A3B8" onclick="copyText('#94A3B8','Dark Steel #94A3B8 copied!')"></div>
-            <div class="qp-dot" style="background:#F8FAFC;" title="Copy #F8FAFC" onclick="copyText('#F8FAFC','Ice White #F8FAFC copied!')"></div>
-          </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="textTop" oninput="onColorPick(this)">
+         <input type="text" data-hex="textTop" maxlength="7" oninput="onHexInput(this)">
         </div>
-
-        <!-- Wordmark Colors (Hidden in Symbol Only mode) -->
-        <div id="wordmarkColorSection">
-          <div class="insp-sub-title">
-            <span>Wordmark Typography</span>
-            <span class="mono" style="color:var(--text-muted); font-size:10px;">#wordmark</span>
-          </div>
-          <div class="color-list">
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Top Text — R ALAM</strong>
-                <span class="mono">#wordmark-primary</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="textTop" oninput="onColorPick(this)">
-                <input type="text" data-hex="textTop" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Bottom Text — ENTERPRISE</strong>
-                <span class="mono">#wordmark-secondary</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="textBottom" oninput="onColorPick(this)">
-                <input type="text" data-hex="textBottom" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-          </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Bottom Text — ENTERPRISE</strong>
+         <span class="mono">#wordmark-secondary</span>
         </div>
-
-        <!-- Symbol Granular Details -->
-        <div>
-          <div class="insp-sub-title">
-            <span>Symbol Details (All 8 Parts)</span>
-            <span class="mono" style="color:var(--text-muted); font-size:10px;">#symbol</span>
-          </div>
-          <div class="color-list">
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Buildings — Primary Faces</strong>
-                <span class="mono">#buildings · .rae-navy</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="buildingsMain" oninput="onColorPick(this)">
-                <input type="text" data-hex="buildingsMain" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Buildings — Shaded Faces</strong>
-                <span class="mono">#buildings · .rae-steel</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="buildingsShade" oninput="onColorPick(this)">
-                <input type="text" data-hex="buildingsShade" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Deck Containers</strong>
-                <span class="mono">#containers · .rae-navy</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="containers" oninput="onColorPick(this)">
-                <input type="text" data-hex="containers" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Ship Bridge &amp; Mast</strong>
-                <span class="mono">#bridge · .rae-navy</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="bridgeMain" oninput="onColorPick(this)">
-                <input type="text" data-hex="bridgeMain" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Ship Bridge — Shaded Side</strong>
-                <span class="mono">#bridge · .rae-steel</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="bridgeShade" oninput="onColorPick(this)">
-                <input type="text" data-hex="bridgeShade" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Ship Hull — Main Body</strong>
-                <span class="mono">#hull · .rae-orange</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="hullMain" oninput="onColorPick(this)">
-                <input type="text" data-hex="hullMain" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Ship Hull — Bow Shadow</strong>
-                <span class="mono">#hull · .rae-orange-dark</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="hullShadow" oninput="onColorPick(this)">
-                <input type="text" data-hex="hullShadow" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-            <div class="color-row">
-              <div class="color-row-label">
-                <strong>Curving Road / Waves</strong>
-                <span class="mono">#road · .rae-navy</span>
-              </div>
-              <div class="color-input-pair">
-                <input type="color" data-key="road" oninput="onColorPick(this)">
-                <input type="text" data-hex="road" maxlength="7" oninput="onHexInput(this)">
-              </div>
-            </div>
-          </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="textBottom" oninput="onColorPick(this)">
+         <input type="text" data-hex="textBottom" maxlength="7" oninput="onHexInput(this)">
         </div>
+       </div>
+      </div>
+     </div>
 
-        <!-- Symbol Framing & Export Options -->
-        <div style="border-top:1px solid var(--border); padding-top:12px; display:grid; gap:9px;">
-          <div class="toggle-line" id="symbolSquareRow" style="display:none;">
-            <span>Square 1:1 Canvas (When Pad &gt; 0%)</span>
-            <input type="checkbox" id="optSymbolSquare" checked onchange="renderStage()">
-          </div>
-          <div class="toggle-line">
-            <span>Include Semantic IDs in SVG Export</span>
-            <input type="checkbox" id="optIncludeIDs" checked onchange="renderStage()">
-          </div>
-          <div class="toggle-line">
-            <span>PNG Transparent Background</span>
-            <input type="checkbox" id="optPngTransparent" checked>
-          </div>
+     <!-- Symbol Granular Details -->
+     <div>
+      <div class="insp-sub-title">
+       <span>Symbol Details (All 8 Parts)</span>
+       <span class="mono" style="color:var(--text-muted); font-size:10px;">#symbol</span>
+      </div>
+      <div class="color-list">
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Buildings — Primary Faces</strong>
+         <span class="mono">#buildings · .rae-navy</span>
         </div>
-      </aside>
+        <div class="color-input-pair">
+         <input type="color" data-key="buildingsMain" oninput="onColorPick(this)">
+         <input type="text" data-hex="buildingsMain" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Buildings — Shaded Faces</strong>
+         <span class="mono">#buildings · .rae-steel</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="buildingsShade" oninput="onColorPick(this)">
+         <input type="text" data-hex="buildingsShade" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Deck Containers</strong>
+         <span class="mono">#containers · .rae-navy</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="containers" oninput="onColorPick(this)">
+         <input type="text" data-hex="containers" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Ship Bridge &amp; Mast</strong>
+         <span class="mono">#bridge · .rae-navy</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="bridgeMain" oninput="onColorPick(this)">
+         <input type="text" data-hex="bridgeMain" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Ship Bridge — Shaded Side</strong>
+         <span class="mono">#bridge · .rae-steel</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="bridgeShade" oninput="onColorPick(this)">
+         <input type="text" data-hex="bridgeShade" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Ship Hull — Main Body</strong>
+         <span class="mono">#hull · .rae-orange</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="hullMain" oninput="onColorPick(this)">
+         <input type="text" data-hex="hullMain" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Ship Hull — Bow Shadow</strong>
+         <span class="mono">#hull · .rae-orange-dark</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="hullShadow" oninput="onColorPick(this)">
+         <input type="text" data-hex="hullShadow" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+       <div class="color-row">
+        <div class="color-row-label">
+         <strong>Curving Road / Waves</strong>
+         <span class="mono">#road · .rae-navy</span>
+        </div>
+        <div class="color-input-pair">
+         <input type="color" data-key="road" oninput="onColorPick(this)">
+         <input type="text" data-hex="road" maxlength="7" oninput="onHexInput(this)">
+        </div>
+       </div>
+      </div>
+     </div>
 
-    </div>
+     <!-- Symbol Framing & Export Options -->
+     <div style="border-top:1px solid var(--border); padding-top:12px; display:grid; gap:9px;">
+      <div class="toggle-line" id="symbolSquareRow" style="display:none;">
+       <span>Square 1:1 Canvas (When Pad &gt; 0%)</span>
+       <input type="checkbox" id="optSymbolSquare" checked onchange="renderStage()">
+      </div>
+      <div class="toggle-line">
+       <span>Include Semantic IDs in SVG Export</span>
+       <input type="checkbox" id="optIncludeIDs" checked onchange="renderStage()">
+      </div>
+      <div class="toggle-line">
+       <span>PNG Transparent Background</span>
+       <input type="checkbox" id="optPngTransparent" checked>
+      </div>
+     </div>
+    </aside>
+
+   </div>
   </section>
 
   <!-- =================================================================
        03 / BRAND COLOR ARCHITECTURE
        ================================================================= -->
   <section id="colors">
-    <div class="sec-head">
-      <div>
-        <span class="sec-eyebrow">03 / Brand Color Architecture</span>
-        <h2 class="sec-title">Brand Color Proportion Rule</h2>
-        <p class="sec-desc">60% Ice / White Canvas • 30% Maritime Navy • 10% Signal Orange. Tap any card to copy its HEX code.</p>
-      </div>
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow">03 / Brand Color Architecture</span>
+     <h2 class="sec-title">Brand Color Proportion Rule</h2>
+     <p class="sec-desc">60% Ice / White Canvas • 30% Maritime Navy • 10% Signal Orange. Tap any card to copy its HEX code.</p>
+    </div>
+   </div>
+
+   <div class="color-arch-card">
+    <div class="proportion-box">
+     <div class="proportion-head">
+      <h3>Brand Color Proportion Rule</h3>
+      <p>60% Ice / White Canvas • 30% Maritime Navy • 10% Signal Orange</p>
+     </div>
+     <div class="prop-bar">
+      <div class="prop-60">60% Surface</div>
+      <div class="prop-30">30% Primary</div>
+      <div class="prop-10">10%</div>
+     </div>
     </div>
 
-    <div class="color-arch-card">
-      <div class="proportion-box">
-        <div class="proportion-head">
-          <h3>Brand Color Proportion Rule</h3>
-          <p>60% Ice / White Canvas • 30% Maritime Navy • 10% Signal Orange</p>
-        </div>
-        <div class="prop-bar">
-          <div class="prop-60">60% Surface</div>
-          <div class="prop-30">30% Primary</div>
-          <div class="prop-10">10%</div>
-        </div>
+    <div class="brand-swatches-grid">
+     <!-- Maritime Navy -->
+     <div class="brand-swatch-card" onclick="copyText('#0A2540', 'Copied #0A2540 (Maritime Navy)')">
+      <div class="bsc-top" style="background:#0A2540; color:#FFFFFF;">
+       <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.14); color:#FFFFFF;">Copy HEX</span>
+       <span class="bsc-hex">#0A2540</span>
       </div>
-
-      <div class="brand-swatches-grid">
-        <!-- Maritime Navy -->
-        <div class="brand-swatch-card" onclick="copyText('#0A2540', 'Copied #0A2540 (Maritime Navy)')">
-          <div class="bsc-top" style="background:#0A2540; color:#FFFFFF;">
-            <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.14); color:#FFFFFF;">Copy HEX</span>
-            <span class="bsc-hex">#0A2540</span>
-          </div>
-          <div class="bsc-body">
-            <span class="bsc-role">Primary · 30%</span>
-            <div class="bsc-name">Maritime Navy</div>
-            <div class="bsc-specs">
-              <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">10, 37, 64</span></div>
-              <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">84, 42, 0, 75</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Signal Orange -->
-        <div class="brand-swatch-card" onclick="copyText('#EA580C', 'Copied #EA580C (Signal Orange)')">
-          <div class="bsc-top" style="background:#EA580C; color:#FFFFFF;">
-            <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.18); color:#FFFFFF;">Copy HEX</span>
-            <span class="bsc-hex">#EA580C</span>
-          </div>
-          <div class="bsc-body">
-            <span class="bsc-role">Brand Accent · 10%</span>
-            <div class="bsc-name">Signal Orange</div>
-            <div class="bsc-specs">
-              <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">234, 88, 12</span></div>
-              <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">0, 62, 95, 8</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Steel Hull Gray -->
-        <div class="brand-swatch-card" onclick="copyText('#475569', 'Copied #475569 (Steel Hull Gray)')">
-          <div class="bsc-top" style="background:#475569; color:#FFFFFF;">
-            <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.16); color:#FFFFFF;">Copy HEX</span>
-            <span class="bsc-hex">#475569</span>
-          </div>
-          <div class="bsc-body">
-            <span class="bsc-role">Structural Neutral</span>
-            <div class="bsc-name">Steel Hull Gray</div>
-            <div class="bsc-specs">
-              <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">71, 85, 105</span></div>
-              <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">32, 19, 0, 59</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Ice Architectural -->
-        <div class="brand-swatch-card" onclick="copyText('#F8FAFC', 'Copied #F8FAFC (Ice Architectural)')">
-          <div class="bsc-top" style="background:#F8FAFC; color:#0A2540; border-bottom:1px solid #E2E8F0;">
-            <span class="bsc-copy-pill" style="background:#FFFFFF; color:#0A2540; border:1px solid #CBD5E1;">Copy HEX</span>
-            <span class="bsc-hex">#F8FAFC</span>
-          </div>
-          <div class="bsc-body">
-            <span class="bsc-role">Clean Canvas · 60%</span>
-            <div class="bsc-name">Ice Architectural</div>
-            <div class="bsc-specs">
-              <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">248, 250, 252</span></div>
-              <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">2, 1, 0, 1</span></div>
-            </div>
-          </div>
-        </div>
+      <div class="bsc-body">
+       <span class="bsc-role">Primary · 30%</span>
+       <div class="bsc-name">Maritime Navy</div>
+       <div class="bsc-specs">
+        <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">10, 37, 64</span></div>
+        <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">84, 42, 0, 75</span></div>
+       </div>
       </div>
+     </div>
 
-      <!-- Dark Mode & Extended Secondary Accents -->
-      <div class="ext-strip">
-        <span style="font-size:12px; font-weight:700; color:var(--text-secondary);">Dark Mode &amp; Hull Shadow Adaptations (Tap to copy):</span>
-        <div class="ext-chips">
-          <div class="ext-chip" onclick="copyText('#9A3412', 'Copied #9A3412 (Hull Bow Light)')"><span class="ext-dot" style="background:#9A3412;"></span>#9A3412 <span style="color:var(--text-secondary);font-weight:500;">Bow Light</span></div>
-          <div class="ext-chip" onclick="copyText('#C2410C', 'Copied #C2410C (Hull Bow Dark)')"><span class="ext-dot" style="background:#C2410C;"></span>#C2410C <span style="color:var(--text-secondary);font-weight:500;">Bow Dark</span></div>
-          <div class="ext-chip" onclick="copyText('#94A3B8', 'Copied #94A3B8 (Dark Steel)')"><span class="ext-dot" style="background:#94A3B8;"></span>#94A3B8 <span style="color:var(--text-secondary);font-weight:500;">Dark Steel</span></div>
-          <div class="ext-chip" onclick="copyText('#CBD5E1', 'Copied #CBD5E1 (Soft Steel)')"><span class="ext-dot" style="background:#CBD5E1;"></span>#CBD5E1 <span style="color:var(--text-secondary);font-weight:500;">Soft Steel</span></div>
-        </div>
+     <!-- Signal Orange -->
+     <div class="brand-swatch-card" onclick="copyText('#EA580C', 'Copied #EA580C (Signal Orange)')">
+      <div class="bsc-top" style="background:#EA580C; color:#FFFFFF;">
+       <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.18); color:#FFFFFF;">Copy HEX</span>
+       <span class="bsc-hex">#EA580C</span>
       </div>
+      <div class="bsc-body">
+       <span class="bsc-role">Brand Accent · 10%</span>
+       <div class="bsc-name">Signal Orange</div>
+       <div class="bsc-specs">
+        <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">234, 88, 12</span></div>
+        <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">0, 62, 95, 8</span></div>
+       </div>
+      </div>
+     </div>
+
+     <!-- Steel Hull Gray -->
+     <div class="brand-swatch-card" onclick="copyText('#475569', 'Copied #475569 (Steel Hull Gray)')">
+      <div class="bsc-top" style="background:#475569; color:#FFFFFF;">
+       <span class="bsc-copy-pill" style="background:rgba(255,255,255,0.16); color:#FFFFFF;">Copy HEX</span>
+       <span class="bsc-hex">#475569</span>
+      </div>
+      <div class="bsc-body">
+       <span class="bsc-role">Structural Neutral</span>
+       <div class="bsc-name">Steel Hull Gray</div>
+       <div class="bsc-specs">
+        <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">71, 85, 105</span></div>
+        <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">32, 19, 0, 59</span></div>
+       </div>
+      </div>
+     </div>
+
+     <!-- Ice Architectural -->
+     <div class="brand-swatch-card" onclick="copyText('#F8FAFC', 'Copied #F8FAFC (Ice Architectural)')">
+      <div class="bsc-top" style="background:#F8FAFC; color:#0A2540; border-bottom:1px solid #E2E8F0;">
+       <span class="bsc-copy-pill" style="background:#FFFFFF; color:#0A2540; border:1px solid #CBD5E1;">Copy HEX</span>
+       <span class="bsc-hex">#F8FAFC</span>
+      </div>
+      <div class="bsc-body">
+       <span class="bsc-role">Clean Canvas · 60%</span>
+       <div class="bsc-name">Ice Architectural</div>
+       <div class="bsc-specs">
+        <div class="bsc-spec-box"><span class="sk">RGB</span><span class="sv">248, 250, 252</span></div>
+        <div class="bsc-spec-box"><span class="sk">CMYK</span><span class="sv">2, 1, 0, 1</span></div>
+       </div>
+      </div>
+     </div>
     </div>
+
+    <!-- Dark Mode & Extended Secondary Accents -->
+    <div class="ext-strip">
+     <span style="font-size:12px; font-weight:700; color:var(--text-secondary);">Dark Mode &amp; Hull Shadow Adaptations (Tap to copy):</span>
+     <div class="ext-chips">
+      <div class="ext-chip" onclick="copyText('#9A3412', 'Copied #9A3412 (Hull Bow Light)')"><span class="ext-dot" style="background:#9A3412;"></span>#9A3412 <span style="color:var(--text-secondary);font-weight:500;">Bow Light</span></div>
+      <div class="ext-chip" onclick="copyText('#C2410C', 'Copied #C2410C (Hull Bow Dark)')"><span class="ext-dot" style="background:#C2410C;"></span>#C2410C <span style="color:var(--text-secondary);font-weight:500;">Bow Dark</span></div>
+      <div class="ext-chip" onclick="copyText('#94A3B8', 'Copied #94A3B8 (Dark Steel)')"><span class="ext-dot" style="background:#94A3B8;"></span>#94A3B8 <span style="color:var(--text-secondary);font-weight:500;">Dark Steel</span></div>
+      <div class="ext-chip" onclick="copyText('#CBD5E1', 'Copied #CBD5E1 (Soft Steel)')"><span class="ext-dot" style="background:#CBD5E1;"></span>#CBD5E1 <span style="color:var(--text-secondary);font-weight:500;">Soft Steel</span></div>
+     </div>
+    </div>
+   </div>
   </section>
 
-</main>
+  <!-- =================================================================
+       04 / BRAND TYPOGRAPHY & LIVE FONT PLAYGROUND
+       ================================================================= -->
+  <section id="fonts">
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow">04 / Brand Typography</span>
+     <h2 class="sec-title">Official Brand Fonts</h2>
+     <p class="sec-desc">All official typefaces used across the R Alam Enterprise logo, website, print stationery, and signage. Type directly in any box below to preview weights and sizes live.</p>
+    </div>
+   </div>
 
-<footer>
-  <strong>R ALAM ENTERPRISE</strong> — Finalized Vector Logo Package &amp; Brand Color Architecture • 1st Class Civil Contractor, Marine Shipbuilding &amp; River Cargo Logistics
-</footer>
+   <div class="fonts-grid">
+    <!-- Font 1: Plus Jakarta Sans -->
+    <div class="font-card">
+     <div class="font-card-head">
+      <div>
+       <span class="font-role">English Primary &amp; Wordmark</span>
+       <div class="font-name" style="font-family:'Plus Jakarta Sans', sans-serif;">Plus Jakarta Sans</div>
+       <p class="font-usage">Logo wordmark, English headlines, website UI, corporate proposals &amp; print stationery.</p>
+      </div>
+      <button type="button" class="btn sm" onclick="copyText(`font-family: 'Plus Jakarta Sans', sans-serif;`, 'Copied Plus Jakarta Sans CSS!')">Copy CSS</button>
+     </div>
 
-<!-- CODE MODAL (SVG & CSS) -->
-<div class="modal-backdrop" id="codeModal" onclick="if(event.target===this) closeCodeModal()">
+     <div class="font-controls-bar">
+      <div class="font-weight-pills" data-font-group="jakarta">
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerJakarta', 400, this)">400</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerJakarta', 500, this)">500</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerJakarta', 600, this)">600</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerJakarta', 700, this)">700</button>
+       <button type="button" class="fw-pill active" onclick="setFontWeight('testerJakarta', 800, this)">800</button>
+      </div>
+      <div class="font-size-inline">
+       <span class="mono" id="sizeLblJakarta">22px</span>
+       <input type="range" class="range-slider" min="13" max="42" step="1" value="22" oninput="setFontSize('testerJakarta', 'sizeLblJakarta', this.value)">
+      </div>
+     </div>
+
+     <textarea id="testerJakarta" class="font-tester-box" spellcheck="false" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; font-size:22px; letter-spacing:-0.015em;" aria-label="Test Plus Jakarta Sans font">R ALAM ENTERPRISE
+Shipbuilding, River Cargo &amp; Civil Infrastructure.</textarea>
+
+     <div class="font-specimen-strip" style="font-family:'Plus Jakarta Sans', sans-serif;">
+      ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789
+     </div>
+    </div>
+
+    <!-- Font 2: Hind Siliguri -->
+    <div class="font-card">
+     <div class="font-card-head">
+      <div>
+       <span class="font-role">Bangla Primary Font</span>
+       <div class="font-name" style="font-family:'Hind Siliguri', sans-serif; letter-spacing:0;">হিন্দ শিলিগুড়ি (Hind Siliguri)</div>
+       <p class="font-usage">বাংলা ওয়েবসাইট, লেটারহেড, ফেসবুক পোস্ট ও সাইনবোর্ডে সর্বোচ্চ স্পষ্টতার জন্য (letter-spacing: 0)।</p>
+      </div>
+      <button type="button" class="btn sm" onclick="copyText(`font-family: 'Hind Siliguri', sans-serif; letter-spacing: 0 !important;`, 'Copied Hind Siliguri CSS!')">Copy CSS</button>
+     </div>
+
+     <div class="font-controls-bar">
+      <div class="font-weight-pills" data-font-group="siliguri">
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerSiliguri', 400, this)">400</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerSiliguri', 500, this)">500</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerSiliguri', 600, this)">600</button>
+       <button type="button" class="fw-pill active" onclick="setFontWeight('testerSiliguri', 700, this)">700</button>
+      </div>
+      <div class="font-size-inline">
+       <span class="mono" id="sizeLblSiliguri">22px</span>
+       <input type="range" class="range-slider" min="13" max="42" step="1" value="22" oninput="setFontSize('testerSiliguri', 'sizeLblSiliguri', this.value)">
+      </div>
+     </div>
+
+     <textarea id="testerSiliguri" class="font-tester-box" spellcheck="false" style="font-family:'Hind Siliguri', sans-serif; font-weight:700; font-size:22px; letter-spacing:0;" aria-label="Test Hind Siliguri font">আর আলম এন্টারপ্রাইজ
+মেরিন শিপবিল্ডিং, দেশব্যাপী নৌ-কার্গো ও সিভিল অবকাঠামো।</textarea>
+
+     <div class="font-specimen-strip" style="font-family:'Hind Siliguri', sans-serif; letter-spacing:0;">
+      অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ · ক খ গ ঘ ঙ চ ছ জ ঝ · ০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ৯
+     </div>
+    </div>
+
+    <!-- Font 3: JetBrains Mono -->
+    <div class="font-card">
+     <div class="font-card-head">
+      <div>
+       <span class="font-role">Technical / Specs &amp; Data</span>
+       <div class="font-name mono">JetBrains Mono</div>
+       <p class="font-usage">Eyebrow tags, reference numbers, HEX/RGB/CMYK specs, phone numbers &amp; technical indices.</p>
+      </div>
+      <button type="button" class="btn sm" onclick="copyText(`font-family: 'JetBrains Mono', ui-monospace, monospace;`, 'Copied JetBrains Mono CSS!')">Copy CSS</button>
+     </div>
+
+     <div class="font-controls-bar">
+      <div class="font-weight-pills" data-font-group="mono">
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerMono', 400, this)">400</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerMono', 500, this)">500</button>
+       <button type="button" class="fw-pill" onclick="setFontWeight('testerMono', 600, this)">600</button>
+       <button type="button" class="fw-pill active" onclick="setFontWeight('testerMono', 700, this)">700</button>
+      </div>
+      <div class="font-size-inline">
+       <span class="mono" id="sizeLblMono">18px</span>
+       <input type="range" class="range-slider" min="12" max="36" step="1" value="18" oninput="setFontSize('testerMono', 'sizeLblMono', this.value)">
+      </div>
+     </div>
+
+     <textarea id="testerMono" class="font-tester-box mono" spellcheck="false" style="font-weight:700; font-size:18px;" aria-label="Test JetBrains Mono font">REF: RAE/NGN/2027/101
+HEX: #0A2540 · #EA580C
+EST. 2020 · +880 1631-142844</textarea>
+
+     <div class="font-specimen-strip mono">
+      0123456789 · #0A2540 #EA580C #475569 #F8FAFC · RAE/BD
+     </div>
+    </div>
+   </div>
+  </section>
+
+ </main>
+
+ <footer>
+  R ALAM ENTERPRISE — Finalized Vector Logo Package &amp; Brand Color Architecture
+ </footer>
+
+ <!-- CODE MODAL (SVG & CSS) -->
+ <div class="modal-backdrop" id="codeModal" onclick="if(event.target===this) closeCodeModal()">
   <div class="modal-box">
-    <div class="modal-head">
-      <div class="modal-tabs">
-        <button class="mtab active" id="mtabSvg" onclick="switchModalTab('svg')">SVG Markup (IDs + Classes)</button>
-        <button class="mtab" id="mtabCss" onclick="switchModalTab('css')">Website Dark/Light CSS</button>
-      </div>
-      <button class="btn sm" style="background:#162238; border-color:#27395A; color:#E2E8F0;" onclick="closeCodeModal()">✕ Close</button>
+   <div class="modal-head">
+    <div class="modal-tabs">
+     <button class="mtab active" id="mtabSvg" onclick="switchModalTab('svg')">SVG Markup (IDs + Classes)</button>
+     <button class="mtab" id="mtabCss" onclick="switchModalTab('css')">Website Dark/Light CSS</button>
     </div>
-    <div class="modal-code-wrap">
-      <pre class="modal-code" id="modalCodeContent"></pre>
+    <button class="btn sm" style="background:#162238; border-color:#27395A; color:#E2E8F0;" onclick="closeCodeModal()">✕ Close</button>
+   </div>
+   <div class="modal-code-wrap">
+    <pre class="modal-code" id="modalCodeContent"></pre>
+   </div>
+   <div class="modal-foot">
+    <span id="modalMetaInfo" class="mono" style="font-size:11.5px; color:#94A3B8;">--</span>
+    <div style="display:flex; gap:8px;">
+     <button class="btn sm" style="background:#162238; border-color:#334155; color:#fff;" onclick="copyModalCode()">📋 Copy Code</button>
+     <button class="btn accent sm" onclick="downloadModalSVG()">⬇ Download .SVG</button>
     </div>
-    <div class="modal-foot">
-      <span id="modalMetaInfo" class="mono" style="font-size:11.5px; color:#94A3B8;">--</span>
-      <div style="display:flex; gap:8px;">
-        <button class="btn sm" style="background:#162238; border-color:#334155; color:#fff;" onclick="copyModalCode()">📋 Copy Code</button>
-        <button class="btn accent sm" onclick="downloadModalSVG()">⬇ Download .SVG</button>
-      </div>
-    </div>
+   </div>
   </div>
-</div>
+ </div>
 
-<div id="toast">Copied!</div>
+ <div id="toast">Copied!</div>
 
-<script>
+ <script>
   // =========================================================================
   // 0. UI THEME (LIGHT / DARK / SYSTEM FOLLOW) & MOBILE MENU
   // =========================================================================
   const systemDarkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
   function getResolvedTheme(mode) {
-    if (mode === 'system') {
-      return systemDarkQuery.matches ? 'dark' : 'light';
-    }
-    return mode === 'dark' ? 'dark' : 'light';
+   if (mode === 'system') {
+    return systemDarkQuery.matches ? 'dark' : 'light';
+   }
+   return mode === 'dark' ? 'dark' : 'light';
   }
 
   function setUiTheme(mode) {
-    try { localStorage.setItem('rae_logo_pkg_theme', mode); } catch (e) {}
-    const resolved = getResolvedTheme(mode);
-    document.documentElement.setAttribute('data-theme', resolved);
+   try {
+    localStorage.setItem('rae_logo_pkg_theme', mode);
+   } catch (e) {}
+   const resolved = getResolvedTheme(mode);
+   document.documentElement.setAttribute('data-theme', resolved);
 
-    document.querySelectorAll('.theme-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.themeOpt === mode);
+   document.querySelectorAll('.theme-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.themeOpt === mode);
+   });
+
+   const navHost = document.getElementById('navLogoHost');
+   if (navHost) {
+    navHost.innerHTML = buildSVG({
+     lockup: 'horizontal',
+     colors: resolved === 'dark' ? PRESETS.dark.colors : PRESETS.light.colors,
+     includeIDs: false,
+     symbolSquare: false,
+     padPct: 0
     });
-
-    const navHost = document.getElementById('navLogoHost');
-    if (navHost) {
-      navHost.innerHTML = buildSVG({
-        lockup: 'horizontal',
-        colors: resolved === 'dark' ? PRESETS.dark.colors : PRESETS.light.colors,
-        includeIDs: false,
-        symbolSquare: false,
-        padPct: 0
-      });
-    }
+   }
   }
 
   systemDarkQuery.addEventListener('change', () => {
-    let saved = 'system';
-    try { saved = localStorage.getItem('rae_logo_pkg_theme') || 'system'; } catch (e) {}
-    if (saved === 'system') setUiTheme('system');
+   let saved = 'system';
+   try {
+    saved = localStorage.getItem('rae_logo_pkg_theme') || 'system';
+   } catch (e) {}
+   if (saved === 'system') setUiTheme('system');
   });
 
   function toggleMobileMenu() {
-    const menu = document.getElementById('mobileMenu');
-    const btn = document.getElementById('hamburgerBtn');
-    const isOpen = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+   const menu = document.getElementById('mobileMenu');
+   const btn = document.getElementById('hamburgerBtn');
+   const isOpen = menu.classList.toggle('open');
+   btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   }
 
   function closeMobileMenu() {
-    const menu = document.getElementById('mobileMenu');
-    const btn = document.getElementById('hamburgerBtn');
-    if (menu) menu.classList.remove('open');
-    if (btn) btn.setAttribute('aria-expanded', 'false');
+   const menu = document.getElementById('mobileMenu');
+   const btn = document.getElementById('hamburgerBtn');
+   if (menu) menu.classList.remove('open');
+   if (btn) btn.setAttribute('aria-expanded', 'false');
   }
 
   document.addEventListener('click', e => {
-    const topbar = document.querySelector('.topbar');
-    if (topbar && !topbar.contains(e.target)) closeMobileMenu();
+   const topbar = document.querySelector('.topbar');
+   if (topbar && !topbar.contains(e.target)) closeMobileMenu();
   });
 
   // =========================================================================
@@ -1660,281 +2288,446 @@
   const WORDMARK_SECONDARY_D = "M118.833 85.736L108.018 85.736L108.018 69.736L118.833 69.736L118.833 72.543L111.254 72.543L111.254 76.301L118.411 76.301L118.411 79.108L111.254 79.108L111.254 82.929L118.833 82.929ZM133.556 85.736L130.32 85.736L130.32 69.736L132.846 69.736L140.051 79.439L140.051 69.736L143.287 69.736L143.287 85.736L140.74 85.736L133.556 75.854ZM161.835 85.736L158.577 85.736L158.577 72.543L154.504 72.543L154.504 69.736L165.846 69.736L165.846 72.543L161.835 72.543ZM187.877 85.736L177.062 85.736L177.062 69.736L187.877 69.736L187.877 72.543L180.298 72.543L180.298 76.301L187.454 76.301L187.454 79.108L180.298 79.108L180.298 82.929L187.877 82.929ZM202.6 85.736L199.364 85.736L199.364 69.736L205.393 69.736Q207.048 69.736 208.326 70.337Q209.609 70.939 210.33 72.087Q211.044 73.222 211.044 74.833Q211.044 76.49 210.253 77.658Q209.456 78.838 208.242 79.347L211.897 85.736L208.25 85.736L204.999 79.931L202.6 79.931ZM202.6 72.543L202.6 77.124L205.436 77.124Q206.161 77.124 206.683 76.844Q207.21 76.56 207.505 76.048Q207.808 75.525 207.808 74.833Q207.808 74.121 207.506 73.608Q207.211 73.106 206.683 72.824Q206.161 72.543 205.436 72.543ZM226.444 85.736L223.208 85.736L223.208 69.736L229.259 69.736Q230.914 69.736 232.192 70.337Q233.475 70.939 234.196 72.087Q234.91 73.222 234.91 74.833Q234.91 76.424 234.185 77.561Q233.454 78.706 232.167 79.327Q230.915 79.931 229.259 79.931L226.444 79.931ZM226.444 72.543L226.444 77.124L229.302 77.124Q230.027 77.124 230.549 76.844Q231.076 76.56 231.371 76.048Q231.674 75.525 231.674 74.833Q231.674 74.121 231.372 73.608Q231.077 73.106 230.55 72.824Q230.027 72.543 229.302 72.543ZM249.808 85.736L246.572 85.736L246.572 69.736L252.603 69.736Q254.257 69.736 255.535 70.337Q256.818 70.939 257.539 72.087Q258.252 73.222 258.252 74.833Q258.252 76.489 257.451 77.676Q256.666 78.838 255.451 79.347L259.105 85.736L255.459 85.736L252.208 79.931L249.808 79.931ZM249.808 72.543L249.808 77.124L252.645 77.124Q253.37 77.124 253.893 76.844Q254.419 76.56 254.715 76.048Q255.016 75.525 255.016 74.833Q255.016 74.121 254.715 73.608Q254.419 73.106 253.893 72.824Q253.37 72.543 252.645 72.543ZM273.653 85.736L270.417 85.736L270.417 69.736L273.653 69.736ZM291.82 85.989Q290.276 85.989 288.957 85.423Q287.643 84.858 286.7 83.85Q285.762 82.847 285.3 81.417L287.999 80.246Q288.624 81.726 289.664 82.472Q290.688 83.204 291.969 83.204Q292.682 83.204 293.215 82.972Q293.712 82.756 293.992 82.37Q294.277 81.978 294.277 81.419Q294.277 80.763 293.912 80.361Q293.518 79.926 292.746 79.688L289.726 78.717Q287.835 78.131 286.887 76.968Q285.918 75.778 285.918 74.2Q285.918 72.82 286.599 71.758Q287.288 70.687 288.526 70.085Q289.764 69.483 291.356 69.483Q292.816 69.483 294.039 69.996Q295.257 70.506 296.12 71.392Q297.012 72.306 297.478 73.61L294.794 74.808Q294.277 73.492 293.387 72.876Q292.511 72.268 291.356 72.268Q290.686 72.268 290.163 72.499Q289.676 72.715 289.384 73.129Q289.111 73.514 289.111 74.073Q289.111 74.691 289.505 75.153Q289.895 75.61 290.706 75.868L293.599 76.775Q295.53 77.405 296.486 78.501Q297.471 79.629 297.471 81.25Q297.471 82.632 296.754 83.695Q296.034 84.765 294.75 85.385Q293.498 85.989 291.82 85.989ZM320.13 85.736L309.316 85.736L309.316 69.736L320.13 69.736L320.13 72.543L312.552 72.543L312.552 76.301L319.708 76.301L319.708 79.108L312.552 79.108L312.552 82.929L320.13 82.929Z";
 
   function fmtN(v) {
-    const s = Number(v).toFixed(3).replace(/(\.\d*?[1-9])0+$/, '$1').replace(/\.0+$/, '');
-    return s === '-0' ? '0' : s;
+   const s = Number(v).toFixed(3).replace(/(\.\d*?[1-9])0+$/, '$1').replace(/\.0+$/, '');
+   return s === '-0' ? '0' : s;
   }
 
   function mapPathD(d, fx, fy) {
-    const tokens = d.match(/[MLHVQCZ]|-?\d*\.?\d+/g);
-    let out = '', i = 0;
-    while (i < tokens.length) {
-      const cmd = tokens[i++];
-      if (cmd === 'M' || cmd === 'L') {
-        out += `${cmd}${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
-      } else if (cmd === 'H') {
-        out += `H${fmtN(fx(parseFloat(tokens[i++])))}`;
-      } else if (cmd === 'V') {
-        out += `V${fmtN(fy(parseFloat(tokens[i++])))}`;
-      } else if (cmd === 'Q') {
-        out += `Q${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
-      } else if (cmd === 'C') {
-        out += `C${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
-      } else if (cmd === 'Z') {
-        out += 'Z';
-      }
+   const tokens = d.match(/[MLHVQCZ]|-?\d*\.?\d+/g);
+   let out = '',
+    i = 0;
+   while (i < tokens.length) {
+    const cmd = tokens[i++];
+    if (cmd === 'M' || cmd === 'L') {
+     out += `${cmd}${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
+    } else if (cmd === 'H') {
+     out += `H${fmtN(fx(parseFloat(tokens[i++])))}`;
+    } else if (cmd === 'V') {
+     out += `V${fmtN(fy(parseFloat(tokens[i++])))}`;
+    } else if (cmd === 'Q') {
+     out += `Q${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
+    } else if (cmd === 'C') {
+     out += `C${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))} ${fmtN(fx(parseFloat(tokens[i++])))} ${fmtN(fy(parseFloat(tokens[i++])))}`;
+    } else if (cmd === 'Z') {
+     out += 'Z';
     }
-    return out;
+   }
+   return out;
   }
 
   function mapPoints(pts, fx, fy) {
-    const nums = pts.match(/-?\d*\.?\d+/g).map(Number);
-    const res = [];
-    for (let i = 0; i < nums.length; i += 2) {
-      res.push(`${fmtN(fx(nums[i]))},${fmtN(fy(nums[i + 1]))}`);
-    }
-    return res.join(' ');
+   const nums = pts.match(/-?\d*\.?\d+/g).map(Number);
+   const res = [];
+   for (let i = 0; i < nums.length; i += 2) {
+    res.push(`${fmtN(fx(nums[i]))},${fmtN(fy(nums[i + 1]))}`);
+   }
+   return res.join(' ');
   }
 
   const BASE_SYMBOL = {
-    buildings: [
-      { role: 'buildingsMain',  cls: 'rae-navy',  pts: '53,210 89,189 89,325 53,332' },
-      { role: 'buildingsMain',  cls: 'rae-navy',  pts: '96,134 136,111 136,269 96,282' },
-      { role: 'buildingsShade', cls: 'rae-steel', pts: '144,111 182,134 182,255 144,267' },
-      { role: 'buildingsMain',  cls: 'rae-navy',  pts: '160,66 208,36 208,246 189,252 189,130 160,112' },
-      { role: 'buildingsShade', cls: 'rae-steel', pts: '216,40 257,66 257,231 216,244' },
-      { role: 'buildingsMain',  cls: 'rae-navy',  pts: '265,92 306,118 306,193 294,193 276,199 276,224 265,228' }
-    ],
-    containers: [
-      '96,292 136,279 136,294 96,305',
-      '142,277 184,263 184,280 142,292',
-      '190,261 236,245 236,266 190,279',
-      '242,243 290,227 290,251 242,264',
-      '96,311 136,300 136,315 96,324',
-      '142,298 184,286 184,305 142,314',
-      '190,285 236,272 236,293 190,303',
-      '242,270 290,257 290,265 272,270 258,290 242,293'
-    ],
-    bridge: [
-      { type: 'path',    role: 'bridgeMain',  cls: 'rae-navy',  d: 'M320,204 V180 L338,177 V205 Z' },
-      { type: 'rect',    role: 'bridgeMain',  cls: 'rae-navy',  x: 347, y: 158, w: 7, h: 48 },
-      { type: 'polygon', role: 'bridgeShade', cls: 'rae-steel', pts: '284,206 296,200 296,214 314,215 314,258 298,262 298,219 284,218' },
-      { type: 'path',    role: 'bridgeMain',  cls: 'rae-navy',  evenOdd: true, d: 'M296,200 L400,206 V219 L390,222 V244 L314,258 V215 L296,214 Z M323,213 L338,214 V229 L323,228 Z M345,214.5 L360,215.5 V230 L345,229 Z M367,216 L381,217 V231 L367,230 Z' }
-    ],
-    hull: [
-      { role: 'hullMain',   cls: 'rae-orange',      d: 'M53,341 L258,298 L276,276 C322,265 372,255 412,251 C390,295 377,345 376,388 C288,348 168,340 64,360 Z' },
-      { role: 'hullShadow', cls: 'rae-orange-dark', d: 'M412,251 C419,254 426,257 430,261 C422,285 384,330 376,388 C377,345 390,295 412,251 Z' }
-    ],
-    road: 'M32,378 C155,344 300,354 395,408 C422,424 434,446 435,470 H230 C256,446 226,410 156,390 C112,378 68,375 32,378 Z M136,371 L164,372 L162,375 L136,373 Z M184,373 L216,377 L212,382 L182,377 Z M236,382 L270,392 L263,398 L231,387 Z M290,400 C304,407 315,414 323,422 L310,423 C302,416 292,409 280,404 Z M334,437 C342,448 346,458 347,470 H336 C335,459 331,448 323,438 Z'
+   buildings: [{
+     role: 'buildingsMain',
+     cls: 'rae-navy',
+     pts: '53,210 89,189 89,325 53,332'
+    },
+    {
+     role: 'buildingsMain',
+     cls: 'rae-navy',
+     pts: '96,134 136,111 136,269 96,282'
+    },
+    {
+     role: 'buildingsShade',
+     cls: 'rae-steel',
+     pts: '144,111 182,134 182,255 144,267'
+    },
+    {
+     role: 'buildingsMain',
+     cls: 'rae-navy',
+     pts: '160,66 208,36 208,246 189,252 189,130 160,112'
+    },
+    {
+     role: 'buildingsShade',
+     cls: 'rae-steel',
+     pts: '216,40 257,66 257,231 216,244'
+    },
+    {
+     role: 'buildingsMain',
+     cls: 'rae-navy',
+     pts: '265,92 306,118 306,193 294,193 276,199 276,224 265,228'
+    }
+   ],
+   containers: [
+    '96,292 136,279 136,294 96,305',
+    '142,277 184,263 184,280 142,292',
+    '190,261 236,245 236,266 190,279',
+    '242,243 290,227 290,251 242,264',
+    '96,311 136,300 136,315 96,324',
+    '142,298 184,286 184,305 142,314',
+    '190,285 236,272 236,293 190,303',
+    '242,270 290,257 290,265 272,270 258,290 242,293'
+   ],
+   bridge: [{
+     type: 'path',
+     role: 'bridgeMain',
+     cls: 'rae-navy',
+     d: 'M320,204 V180 L338,177 V205 Z'
+    },
+    {
+     type: 'rect',
+     role: 'bridgeMain',
+     cls: 'rae-navy',
+     x: 347,
+     y: 158,
+     w: 7,
+     h: 48
+    },
+    {
+     type: 'polygon',
+     role: 'bridgeShade',
+     cls: 'rae-steel',
+     pts: '284,206 296,200 296,214 314,215 314,258 298,262 298,219 284,218'
+    },
+    {
+     type: 'path',
+     role: 'bridgeMain',
+     cls: 'rae-navy',
+     evenOdd: true,
+     d: 'M296,200 L400,206 V219 L390,222 V244 L314,258 V215 L296,214 Z M323,213 L338,214 V229 L323,228 Z M345,214.5 L360,215.5 V230 L345,229 Z M367,216 L381,217 V231 L367,230 Z'
+    }
+   ],
+   hull: [{
+     role: 'hullMain',
+     cls: 'rae-orange',
+     d: 'M53,341 L258,298 L276,276 C322,265 372,255 412,251 C390,295 377,345 376,388 C288,348 168,340 64,360 Z'
+    },
+    {
+     role: 'hullShadow',
+     cls: 'rae-orange-dark',
+     d: 'M412,251 C419,254 426,257 430,261 C422,285 384,330 376,388 C377,345 390,295 412,251 Z'
+    }
+   ],
+   road: 'M32,378 C155,344 300,354 395,408 C422,424 434,446 435,470 H230 C256,446 226,410 156,390 C112,378 68,375 32,378 Z M136,371 L164,372 L162,375 L136,373 Z M184,373 L216,377 L212,382 L182,377 Z M236,382 L270,392 L263,398 L231,387 Z M290,400 C304,407 315,414 323,422 L310,423 C302,416 292,409 280,404 Z M334,437 C342,448 346,458 347,470 H336 C335,459 331,448 323,438 Z'
   };
 
   // =========================================================================
   // 2. CURATED OFFICIAL COLOR PRESETS
   // =========================================================================
   const PRESETS = {
-    light: {
-      name: 'Light (Primary)',
-      desc: 'Ice / White Surface',
-      tag: 'Primary',
-      surface: '#F8FAFC',
-      colors: {
-        buildingsMain: '#0A2540', buildingsShade: '#475569',
-        containers: '#0A2540', bridgeMain: '#0A2540', bridgeShade: '#475569',
-        hullMain: '#EA580C', hullShadow: '#9A3412', road: '#0A2540',
-        textTop: '#0A2540', textBottom: '#475569'
-      }
-    },
-    dark: {
-      name: 'Dark Navy',
-      desc: 'Maritime Navy Surface',
-      tag: 'Dark Mode',
-      surface: '#0A2540',
-      colors: {
-        buildingsMain: '#F8FAFC', buildingsShade: '#94A3B8',
-        containers: '#F8FAFC', bridgeMain: '#F8FAFC', bridgeShade: '#94A3B8',
-        hullMain: '#EA580C', hullShadow: '#C2410C', road: '#F8FAFC',
-        textTop: '#F8FAFC', textBottom: '#CBD5E1'
-      }
-    },
-    darkSlate: {
-      name: 'Dark Obsidian',
-      desc: 'Deep Charcoal / Footer',
-      tag: 'Dark UI',
-      surface: '#0F172A',
-      colors: {
-        buildingsMain: '#FFFFFF', buildingsShade: '#94A3B8',
-        containers: '#FFFFFF', bridgeMain: '#FFFFFF', bridgeShade: '#94A3B8',
-        hullMain: '#F97316', hullShadow: '#C2410C', road: '#FFFFFF',
-        textTop: '#FFFFFF', textBottom: '#CBD5E1'
-      }
-    },
-    onOrange: {
-      name: 'On Signal Orange',
-      desc: 'Orange Banner / Vest',
-      tag: 'Accent BG',
-      surface: '#EA580C',
-      colors: {
-        buildingsMain: '#0A2540', buildingsShade: '#1E3A5F',
-        containers: '#0A2540', bridgeMain: '#0A2540', bridgeShade: '#1E3A5F',
-        hullMain: '#FFFFFF', hullShadow: '#E2E8F0', road: '#0A2540',
-        textTop: '#FFFFFF', textBottom: '#0A2540'
-      }
-    },
-    monoNavy: {
-      name: 'Mono Navy',
-      desc: 'Corporate Seal / Letter',
-      tag: '1-Hue',
-      surface: '#FFFFFF',
-      colors: {
-        buildingsMain: '#0A2540', buildingsShade: '#334155',
-        containers: '#0A2540', bridgeMain: '#0A2540', bridgeShade: '#334155',
-        hullMain: '#0A2540', hullShadow: '#061729', road: '#0A2540',
-        textTop: '#0A2540', textBottom: '#334155'
-      }
-    },
-    monoBlack: {
-      name: 'Mono Black',
-      desc: 'Rubber Stamp / Laser',
-      tag: '1-Color',
-      surface: '#FFFFFF',
-      colors: {
-        buildingsMain: '#000000', buildingsShade: '#000000',
-        containers: '#000000', bridgeMain: '#000000', bridgeShade: '#000000',
-        hullMain: '#000000', hullShadow: '#000000', road: '#000000',
-        textTop: '#000000', textBottom: '#000000'
-      }
-    },
-    monoWhite: {
-      name: 'Mono White',
-      desc: 'Watermark / Photo Stamp',
-      tag: 'Reversed',
-      surface: '#0A2540',
-      colors: {
-        buildingsMain: '#FFFFFF', buildingsShade: '#FFFFFF',
-        containers: '#FFFFFF', bridgeMain: '#FFFFFF', bridgeShade: '#FFFFFF',
-        hullMain: '#FFFFFF', hullShadow: '#FFFFFF', road: '#FFFFFF',
-        textTop: '#FFFFFF', textBottom: '#FFFFFF'
-      }
-    },
-    grayscale: {
-      name: 'Grayscale Print',
-      desc: 'B&W Tender / Photocopy',
-      tag: 'B&W Print',
-      surface: '#FFFFFF',
-      colors: {
-        buildingsMain: '#0F172A', buildingsShade: '#64748B',
-        containers: '#0F172A', bridgeMain: '#0F172A', bridgeShade: '#64748B',
-        hullMain: '#475569', hullShadow: '#334155', road: '#0F172A',
-        textTop: '#0F172A', textBottom: '#475569'
-      }
+   light: {
+    name: 'Light (Primary)',
+    desc: 'Ice / White Surface',
+    tag: 'Primary',
+    surface: '#F8FAFC',
+    colors: {
+     buildingsMain: '#0A2540',
+     buildingsShade: '#475569',
+     containers: '#0A2540',
+     bridgeMain: '#0A2540',
+     bridgeShade: '#475569',
+     hullMain: '#EA580C',
+     hullShadow: '#9A3412',
+     road: '#0A2540',
+     textTop: '#0A2540',
+     textBottom: '#475569'
     }
+   },
+   dark: {
+    name: 'Dark Navy',
+    desc: 'Maritime Navy Surface',
+    tag: 'Dark Mode',
+    surface: '#0A2540',
+    colors: {
+     buildingsMain: '#F8FAFC',
+     buildingsShade: '#94A3B8',
+     containers: '#F8FAFC',
+     bridgeMain: '#F8FAFC',
+     bridgeShade: '#94A3B8',
+     hullMain: '#EA580C',
+     hullShadow: '#C2410C',
+     road: '#F8FAFC',
+     textTop: '#F8FAFC',
+     textBottom: '#CBD5E1'
+    }
+   },
+   darkSlate: {
+    name: 'Dark Obsidian',
+    desc: 'Deep Charcoal / Footer',
+    tag: 'Dark UI',
+    surface: '#0F172A',
+    colors: {
+     buildingsMain: '#FFFFFF',
+     buildingsShade: '#94A3B8',
+     containers: '#FFFFFF',
+     bridgeMain: '#FFFFFF',
+     bridgeShade: '#94A3B8',
+     hullMain: '#F97316',
+     hullShadow: '#C2410C',
+     road: '#FFFFFF',
+     textTop: '#FFFFFF',
+     textBottom: '#CBD5E1'
+    }
+   },
+   onOrange: {
+    name: 'On Signal Orange',
+    desc: 'Orange Banner / Vest',
+    tag: 'Accent BG',
+    surface: '#EA580C',
+    colors: {
+     buildingsMain: '#0A2540',
+     buildingsShade: '#1E3A5F',
+     containers: '#0A2540',
+     bridgeMain: '#0A2540',
+     bridgeShade: '#1E3A5F',
+     hullMain: '#FFFFFF',
+     hullShadow: '#E2E8F0',
+     road: '#0A2540',
+     textTop: '#FFFFFF',
+     textBottom: '#0A2540'
+    }
+   },
+   monoNavy: {
+    name: 'Mono Navy',
+    desc: 'Corporate Seal / Letter',
+    tag: '1-Hue',
+    surface: '#FFFFFF',
+    colors: {
+     buildingsMain: '#0A2540',
+     buildingsShade: '#334155',
+     containers: '#0A2540',
+     bridgeMain: '#0A2540',
+     bridgeShade: '#334155',
+     hullMain: '#0A2540',
+     hullShadow: '#061729',
+     road: '#0A2540',
+     textTop: '#0A2540',
+     textBottom: '#334155'
+    }
+   },
+   monoBlack: {
+    name: 'Mono Black',
+    desc: 'Rubber Stamp / Laser',
+    tag: '1-Color',
+    surface: '#FFFFFF',
+    colors: {
+     buildingsMain: '#000000',
+     buildingsShade: '#000000',
+     containers: '#000000',
+     bridgeMain: '#000000',
+     bridgeShade: '#000000',
+     hullMain: '#000000',
+     hullShadow: '#000000',
+     road: '#000000',
+     textTop: '#000000',
+     textBottom: '#000000'
+    }
+   },
+   monoWhite: {
+    name: 'Mono White',
+    desc: 'Watermark / Photo Stamp',
+    tag: 'Reversed',
+    surface: '#0A2540',
+    colors: {
+     buildingsMain: '#FFFFFF',
+     buildingsShade: '#FFFFFF',
+     containers: '#FFFFFF',
+     bridgeMain: '#FFFFFF',
+     bridgeShade: '#FFFFFF',
+     hullMain: '#FFFFFF',
+     hullShadow: '#FFFFFF',
+     road: '#FFFFFF',
+     textTop: '#FFFFFF',
+     textBottom: '#FFFFFF'
+    }
+   },
+   grayscale: {
+    name: 'Grayscale Print',
+    desc: 'B&W Tender / Photocopy',
+    tag: 'B&W Print',
+    surface: '#FFFFFF',
+    colors: {
+     buildingsMain: '#0F172A',
+     buildingsShade: '#64748B',
+     containers: '#0F172A',
+     bridgeMain: '#0F172A',
+     bridgeShade: '#64748B',
+     hullMain: '#475569',
+     hullShadow: '#334155',
+     road: '#0F172A',
+     textTop: '#0F172A',
+     textBottom: '#475569'
+    }
+   }
   };
 
   // =========================================================================
-  // 3. APP STATE
+  // 3. APP STATE & SLIDER READERS
   // =========================================================================
   const state = {
-    lockup: 'horizontal',
-    galleryLockup: 'horizontal',
-    activePreset: 'light',
-    surface: '#F8FAFC',
-    colors: { ...PRESETS.light.colors },
-    modalTab: 'svg',
-    modalConfig: null
+   lockup: 'horizontal',
+   galleryLockup: 'horizontal',
+   activePreset: 'light',
+   surface: '#F8FAFC',
+   colors: {
+    ...PRESETS.light.colors
+   },
+   modalTab: 'svg',
+   modalConfig: null
   };
 
-  function getSafePadValue(selectId) {
-    const el = document.getElementById(selectId);
-    if (!el) return 0;
-    const val = parseInt(el.value, 10);
-    return Number.isNaN(val) ? 0 : Math.max(0, Math.min(100, val));
+  function getSafePadValue(inputId) {
+   const el = document.getElementById(inputId);
+   if (!el) return 0;
+   const val = parseInt(el.value, 10);
+   return Number.isNaN(val) ? 0 : Math.max(0, Math.min(100, val));
+  }
+
+  function getSafeSizeValue(inputId) {
+   const el = document.getElementById(inputId);
+   if (!el) return 2000;
+   const val = parseInt(el.value, 10);
+   return Number.isNaN(val) ? 2000 : Math.max(50, Math.min(4000, val));
+  }
+
+  function onGallerySizeSlide(val) {
+   document.getElementById('gallerySizeVal').textContent = `${val} px`;
+  }
+
+  function onGalleryPadSlide(val) {
+   document.getElementById('galleryPadVal').textContent = `${val}%`;
+  }
+
+  function onStudioSizeSlide(val) {
+   document.getElementById('rasterSizeVal').textContent = `${val} px`;
+  }
+
+  function onStudioPadSlide(val) {
+   document.getElementById('exportPadVal').textContent = `${val}%`;
+   renderStage();
   }
 
   // =========================================================================
-  // 4. CLEAN SEMANTIC SVG GENERATOR (EXACT 0% & 10-100% PADDING SUPPORT)
+  // 4. CLEAN SEMANTIC SVG GENERATOR (EXACT 0% & 1-100% PADDING SUPPORT)
   // =========================================================================
-  function buildSVG({ lockup, colors, includeIDs = true, symbolSquare = false, padPct = 0 }) {
-    const idAttr = name => includeIDs ? ` id="${name}"` : '';
+  function getLogoBounds(lockup, symbolSquare, padPct) {
+   let baseX, baseY, baseW, baseH, fx, fy, scaleVal;
 
-    let baseX, baseY, baseW, baseH, fx, fy, scaleVal;
+   if (lockup === 'horizontal') {
+    baseX = 0;
+    baseY = 0;
+    baseW = 320.13;
+    baseH = 96;
+    scaleVal = 96 / 440;
+    fx = x => (x + 22.5 - 52) * scaleVal;
+    fy = y => (y + 3 - 36) * scaleVal;
+   } else if (lockup === 'symbol') {
+    scaleVal = 1;
+    fx = x => x + 22.5;
+    fy = y => y + 3;
+    baseX = 54.5;
+    baseY = 39;
+    baseW = 403;
+    baseH = 434;
+   } else {
+    baseX = 0;
+    baseY = 0;
+    baseW = 212.11;
+    baseH = 240;
+    const iconTargetH = 155;
+    scaleVal = iconTargetH / 440;
+    const ox = 31.2;
+    const oy = 0;
+    fx = x => ox + (x + 22.5 - 52) * scaleVal;
+    fy = y => oy + (y + 3 - 36) * scaleVal;
+   }
 
-    if (lockup === 'horizontal') {
-      baseX = 0; baseY = 0; baseW = 320.13; baseH = 96;
-      scaleVal = 96 / 440;
-      fx = x => (x + 22.5 - 52) * scaleVal;
-      fy = y => (y + 3 - 36) * scaleVal;
-    } else if (lockup === 'symbol') {
-      // Exact tight artwork bounding box of symbol: x [54.5 .. 457.5], y [39 .. 473]
-      scaleVal = 1;
-      fx = x => x + 22.5;
-      fy = y => y + 3;
-      baseX = 54.5;
-      baseY = 39;
-      baseW = 403;
-      baseH = 434;
-    } else {
-      baseX = 0; baseY = 0; baseW = 212.11; baseH = 240;
-      const iconTargetH = 155;
-      scaleVal = iconTargetH / 440;
-      const ox = 31.2;
-      const oy = 0;
-      fx = x => ox + (x + 22.5 - 52) * scaleVal;
-      fy = y => oy + (y + 3 - 36) * scaleVal;
+   let vbX = baseX,
+    vbY = baseY,
+    vbW = baseW,
+    vbH = baseH;
+   const padRatio = (padPct || 0) / 100;
+
+   if (padRatio === 0) {
+    vbX = baseX;
+    vbY = baseY;
+    vbW = baseW;
+    vbH = baseH;
+   } else if (lockup === 'symbol' && symbolSquare) {
+    const pad = baseW * padRatio;
+    const side = Math.max(baseW, baseH) + pad * 2;
+    const cx = baseX + baseW / 2;
+    const cy = baseY + baseH / 2;
+    vbX = cx - side / 2;
+    vbY = cy - side / 2;
+    vbW = side;
+    vbH = side;
+   } else {
+    const pad = baseW * padRatio;
+    vbX = baseX - pad;
+    vbY = baseY - pad;
+    vbW = baseW + pad * 2;
+    vbH = baseH + pad * 2;
+   }
+
+   return {
+    baseX,
+    baseY,
+    baseW,
+    baseH,
+    vbX,
+    vbY,
+    vbW,
+    vbH,
+    fx,
+    fy,
+    scaleVal
+   };
+  }
+
+  function buildSVG({
+   lockup,
+   colors,
+   includeIDs = true,
+   symbolSquare = false,
+   padPct = 0
+  }) {
+   const idAttr = name => includeIDs ? ` id="${name}"` : '';
+   const {
+    vbX,
+    vbY,
+    vbW,
+    vbH,
+    fx,
+    fy,
+    scaleVal
+   } = getLogoBounds(lockup, symbolSquare, padPct);
+
+   const bPolys = BASE_SYMBOL.buildings.map(p =>
+    `      <polygon class="${p.cls}" fill="${colors[p.role]}" points="${mapPoints(p.pts, fx, fy)}"/>`
+   ).join('\n');
+
+   const cPolys = BASE_SYMBOL.containers.map(pts =>
+    `      <polygon points="${mapPoints(pts, fx, fy)}"/>`
+   ).join('\n');
+
+   const brShapes = BASE_SYMBOL.bridge.map(s => {
+    const fill = colors[s.role];
+    if (s.type === 'rect') {
+     return `      <rect class="${s.cls}" fill="${fill}" x="${fmtN(fx(s.x))}" y="${fmtN(fy(s.y))}" width="${fmtN(s.w * scaleVal)}" height="${fmtN(s.h * scaleVal)}"/>`;
     }
-
-    // Apply exact 0% or 10%–100% symmetric padding
-    let vbX = baseX, vbY = baseY, vbW = baseW, vbH = baseH;
-    const padRatio = (padPct || 0) / 100;
-
-    if (padRatio === 0) {
-      // Pad 0% strictly trims to exact edge-to-edge artwork bounds (zero extra space)
-      vbX = baseX;
-      vbY = baseY;
-      vbW = baseW;
-      vbH = baseH;
-    } else if (lockup === 'symbol' && symbolSquare) {
-      const pad = baseW * padRatio;
-      const side = Math.max(baseW, baseH) + pad * 2;
-      const cx = baseX + baseW / 2;
-      const cy = baseY + baseH / 2;
-      vbX = cx - side / 2;
-      vbY = cy - side / 2;
-      vbW = side;
-      vbH = side;
-    } else {
-      const pad = baseW * padRatio;
-      vbX = baseX - pad;
-      vbY = baseY - pad;
-      vbW = baseW + pad * 2;
-      vbH = baseH + pad * 2;
+    if (s.type === 'polygon') {
+     return `      <polygon class="${s.cls}" fill="${fill}" points="${mapPoints(s.pts, fx, fy)}"/>`;
     }
+    const fr = s.evenOdd ? ' fill-rule="evenodd"' : '';
+    return `      <path class="${s.cls}" fill="${fill}"${fr} d="${mapPathD(s.d, fx, fy)}"/>`;
+   }).join('\n');
 
-    const bPolys = BASE_SYMBOL.buildings.map(p =>
-      `      <polygon class="${p.cls}" fill="${colors[p.role]}" points="${mapPoints(p.pts, fx, fy)}"/>`
-    ).join('\n');
+   const hPaths = BASE_SYMBOL.hull.map(h =>
+    `      <path class="${h.cls}" fill="${colors[h.role]}" d="${mapPathD(h.d, fx, fy)}"/>`
+   ).join('\n');
 
-    const cPolys = BASE_SYMBOL.containers.map(pts =>
-      `      <polygon points="${mapPoints(pts, fx, fy)}"/>`
-    ).join('\n');
+   const rPath = `      <path class="rae-navy" fill="${colors.road}" fill-rule="evenodd" d="${mapPathD(BASE_SYMBOL.road, fx, fy)}"/>`;
 
-    const brShapes = BASE_SYMBOL.bridge.map(s => {
-      const fill = colors[s.role];
-      if (s.type === 'rect') {
-        return `      <rect class="${s.cls}" fill="${fill}" x="${fmtN(fx(s.x))}" y="${fmtN(fy(s.y))}" width="${fmtN(s.w * scaleVal)}" height="${fmtN(s.h * scaleVal)}"/>`;
-      }
-      if (s.type === 'polygon') {
-        return `      <polygon class="${s.cls}" fill="${fill}" points="${mapPoints(s.pts, fx, fy)}"/>`;
-      }
-      const fr = s.evenOdd ? ' fill-rule="evenodd"' : '';
-      return `      <path class="${s.cls}" fill="${fill}"${fr} d="${mapPathD(s.d, fx, fy)}"/>`;
-    }).join('\n');
-
-    const hPaths = BASE_SYMBOL.hull.map(h =>
-      `      <path class="${h.cls}" fill="${colors[h.role]}" d="${mapPathD(h.d, fx, fy)}"/>`
-    ).join('\n');
-
-    const rPath = `      <path class="rae-navy" fill="${colors.road}" fill-rule="evenodd" d="${mapPathD(BASE_SYMBOL.road, fx, fy)}"/>`;
-
-    const symbolBlock = `  <g${idAttr('symbol')} class="rae-symbol">
+   const symbolBlock = `  <g${idAttr('symbol')} class="rae-symbol">
     <g${idAttr('buildings')} class="rae-buildings">
 ${bPolys}
     </g>
@@ -1952,27 +2745,27 @@ ${rPath}
     </g>
   </g>`;
 
-    let wordmarkBlock = '';
-    if (lockup === 'horizontal') {
-      wordmarkBlock = `\n  <g${idAttr('wordmark')} class="rae-wordmark">
+   let wordmarkBlock = '';
+   if (lockup === 'horizontal') {
+    wordmarkBlock = `\n  <g${idAttr('wordmark')} class="rae-wordmark">
     <path${idAttr('wordmark-primary')} class="rae-wordmark-primary rae-navy" fill="${colors.textTop}" d="${WORDMARK_PRIMARY_D}"/>
     <path${idAttr('wordmark-secondary')} class="rae-wordmark-secondary rae-steel" fill="${colors.textBottom}" d="${WORDMARK_SECONDARY_D}"/>
   </g>`;
-    } else if (lockup === 'stacked') {
-      const wfx = x => x - 108.018;
-      const wfy = y => y - 19.006 + 173;
-      wordmarkBlock = `\n  <g${idAttr('wordmark')} class="rae-wordmark">
+   } else if (lockup === 'stacked') {
+    const wfx = x => x - 108.018;
+    const wfy = y => y - 19.006 + 173;
+    wordmarkBlock = `\n  <g${idAttr('wordmark')} class="rae-wordmark">
     <path${idAttr('wordmark-primary')} class="rae-wordmark-primary rae-navy" fill="${colors.textTop}" d="${mapPathD(WORDMARK_PRIMARY_D, wfx, wfy)}"/>
     <path${idAttr('wordmark-secondary')} class="rae-wordmark-secondary rae-steel" fill="${colors.textBottom}" d="${mapPathD(WORDMARK_SECONDARY_D, wfx, wfy)}"/>
   </g>`;
-    }
+   }
 
-    const label = lockup === 'symbol' ? 'R Alam Enterprise Symbol' : 'R Alam Enterprise';
-    return `<svg class="rae-logo" xmlns="http://www.w3.org/2000/svg" viewBox="${fmtN(vbX)} ${fmtN(vbY)} ${fmtN(vbW)} ${fmtN(vbH)}" width="${fmtN(vbW)}" height="${fmtN(vbH)}" role="img" aria-label="${label}">\n${symbolBlock}${wordmarkBlock}\n</svg>`;
+   const label = lockup === 'symbol' ? 'R Alam Enterprise Symbol' : 'R Alam Enterprise';
+   return `<svg class="rae-logo" xmlns="http://www.w3.org/2000/svg" viewBox="${fmtN(vbX)} ${fmtN(vbY)} ${fmtN(vbW)} ${fmtN(vbH)}" width="${fmtN(vbW)}" height="${fmtN(vbH)}" role="img" aria-label="${label}">\n${symbolBlock}${wordmarkBlock}\n</svg>`;
   }
 
   function buildWebsiteCSS() {
-    return `/* R ALAM ENTERPRISE — Responsive Dark / Light Mode Logo CSS */
+   return `/* R ALAM ENTERPRISE — Responsive Dark / Light Mode Logo CSS */
 .rae-logo {
   height: 48px;
   width: auto;
@@ -2006,249 +2799,342 @@ ${rPath}
 .rae-logo--mono * { fill: currentColor; }`;
   }
 
+  // Helper to adapt subtle preview-only dashed guide contrast to stage surface
+  function isDarkSurface(surfaceVal) {
+   if (!surfaceVal || surfaceVal === 'transparent') return false;
+   const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(surfaceVal.trim());
+   if (!m) return false;
+   const r = parseInt(m[1], 16),
+    g = parseInt(m[2], 16),
+    b = parseInt(m[3], 16);
+   const luma = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+   return luma < 0.52;
+  }
+
   // =========================================================================
   // 5. STUDIO INTERACTIONS
   // =========================================================================
   function syncColorInputs() {
-    Object.keys(state.colors).forEach(k => {
-      const hex = state.colors[k].toUpperCase();
-      const cp = document.querySelector(`input[type="color"][data-key="${k}"]`);
-      const tx = document.querySelector(`input[type="text"][data-hex="${k}"]`);
-      if (cp) cp.value = hex;
-      if (tx) tx.value = hex;
-    });
+   Object.keys(state.colors).forEach(k => {
+    const hex = state.colors[k].toUpperCase();
+    const cp = document.querySelector(`input[type="color"][data-key="${k}"]`);
+    const tx = document.querySelector(`input[type="text"][data-hex="${k}"]`);
+    if (cp) cp.value = hex;
+    if (tx) tx.value = hex;
+   });
   }
 
   function onColorPick(el) {
-    const key = el.dataset.key;
-    state.colors[key] = el.value.toUpperCase();
-    const tx = document.querySelector(`input[type="text"][data-hex="${key}"]`);
-    if (tx) tx.value = state.colors[key];
-    clearActivePresetPill();
-    renderStage();
+   const key = el.dataset.key;
+   state.colors[key] = el.value.toUpperCase();
+   const tx = document.querySelector(`input[type="text"][data-hex="${key}"]`);
+   if (tx) tx.value = state.colors[key];
+   clearActivePresetPill();
+   renderStage();
   }
 
   function onHexInput(el) {
-    const key = el.dataset.hex;
-    let v = el.value.trim();
-    if (!v.startsWith('#')) v = '#' + v;
-    if (/^#[0-9A-Fa-f]{6}$/.test(v)) {
-      state.colors[key] = v.toUpperCase();
-      const cp = document.querySelector(`input[type="color"][data-key="${key}"]`);
-      if (cp) cp.value = state.colors[key];
-      clearActivePresetPill();
-      renderStage();
-    }
+   const key = el.dataset.hex;
+   let v = el.value.trim();
+   if (!v.startsWith('#')) v = '#' + v;
+   if (/^#[0-9A-Fa-f]{6}$/.test(v)) {
+    state.colors[key] = v.toUpperCase();
+    const cp = document.querySelector(`input[type="color"][data-key="${key}"]`);
+    if (cp) cp.value = state.colors[key];
+    clearActivePresetPill();
+    renderStage();
+   }
   }
 
   function clearActivePresetPill() {
-    document.querySelectorAll('#presetStrip .preset-pill').forEach(p => p.classList.remove('active'));
+   document.querySelectorAll('#presetStrip .preset-pill').forEach(p => p.classList.remove('active'));
   }
 
   function setLockup(l) {
-    state.lockup = l;
-    document.querySelectorAll('#lockupTabs .seg-tab').forEach(t => t.classList.toggle('active', t.dataset.lockup === l));
-    document.getElementById('wordmarkColorSection').style.display = (l === 'symbol') ? 'none' : 'block';
-    document.getElementById('symbolSquareRow').style.display = (l === 'symbol') ? 'flex' : 'none';
-    renderStage();
+   state.lockup = l;
+   document.querySelectorAll('#lockupTabs .seg-tab').forEach(t => t.classList.toggle('active', t.dataset.lockup === l));
+   document.getElementById('wordmarkColorSection').style.display = (l === 'symbol') ? 'none' : 'block';
+   document.getElementById('symbolSquareRow').style.display = (l === 'symbol') ? 'flex' : 'none';
+   renderStage();
   }
 
   function applyPreset(key, keepSurface = false) {
-    const p = PRESETS[key];
-    if (!p) return;
-    state.activePreset = key;
-    state.colors = { ...p.colors };
-    document.querySelectorAll('#presetStrip .preset-pill').forEach(el => {
-      el.classList.toggle('active', el.dataset.preset === key);
-    });
-    if (!keepSurface) {
-      setSurface(p.surface, findMatchingSurfaceChip(p.surface));
-    }
-    syncColorInputs();
-    renderStage();
+   const p = PRESETS[key];
+   if (!p) return;
+   state.activePreset = key;
+   state.colors = {
+    ...p.colors
+   };
+   document.querySelectorAll('#presetStrip .preset-pill').forEach(el => {
+    el.classList.toggle('active', el.dataset.preset === key);
+   });
+   if (!keepSurface) {
+    setSurface(p.surface, findMatchingSurfaceChip(p.surface), true);
+   }
+   syncColorInputs();
+   renderStage();
   }
 
   function resetCurrentPreset() {
-    applyPreset(state.activePreset || 'light');
-    showToast('Colors reset to preset');
+   applyPreset(state.activePreset || 'light');
+   showToast('Colors reset to preset');
   }
 
   function findMatchingSurfaceChip(hex) {
-    const chips = document.querySelectorAll('.bg-strip .bg-chip');
-    for (const c of chips) {
-      if (c.title.toUpperCase().includes(hex.toUpperCase())) return c;
-    }
-    return null;
+   const chips = document.querySelectorAll('.bg-strip .bg-chip');
+   for (const c of chips) {
+    if (c.title.toUpperCase().includes(hex.toUpperCase())) return c;
+   }
+   return null;
   }
 
-  function setSurface(val, chipEl) {
-    state.surface = val;
-    document.querySelectorAll('.bg-strip .bg-chip').forEach(c => c.classList.remove('active'));
-    if (chipEl) chipEl.classList.add('active');
-    const canvas = document.getElementById('previewCanvas');
-    if (val === 'transparent') {
-      canvas.classList.add('checker-large');
-      canvas.style.backgroundColor = '#FFFFFF';
-    } else {
-      canvas.classList.remove('checker-large');
-      canvas.style.backgroundColor = val;
-      if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
-        document.getElementById('customSurfacePicker').value = val;
-      }
+  function setSurface(val, chipEl, skipRender = false) {
+   state.surface = val;
+   document.querySelectorAll('.bg-strip .bg-chip').forEach(c => c.classList.remove('active'));
+   if (chipEl) chipEl.classList.add('active');
+   const canvas = document.getElementById('previewCanvas');
+   if (val === 'transparent') {
+    canvas.classList.add('checker-large');
+    canvas.style.backgroundColor = '#FFFFFF';
+   } else {
+    canvas.classList.remove('checker-large');
+    canvas.style.backgroundColor = val;
+    if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
+     document.getElementById('customSurfacePicker').value = val;
     }
+   }
+   if (!skipRender) renderStage();
   }
 
   function renderStage() {
-    const includeIDs = document.getElementById('optIncludeIDs').checked;
-    const symbolSquare = document.getElementById('optSymbolSquare').checked;
-    const padPct = getSafePadValue('exportPadSelect');
+   const includeIDs = document.getElementById('optIncludeIDs').checked;
+   const symbolSquare = document.getElementById('optSymbolSquare').checked;
+   const padPct = getSafePadValue('exportPadRange');
 
-    // Keep live stage tightly framed while displaying exact export ViewBox in badge
-    const stageSvg = buildSVG({ lockup: state.lockup, colors: state.colors, includeIDs, symbolSquare, padPct: 0 });
-    const exportSvg = buildSVG({ lockup: state.lockup, colors: state.colors, includeIDs, symbolSquare, padPct });
+   const bounds = getLogoBounds(state.lockup, symbolSquare, padPct);
+   const exportSvg = buildSVG({
+    lockup: state.lockup,
+    colors: state.colors,
+    includeIDs,
+    symbolSquare,
+    padPct
+   });
 
-    const host = document.getElementById('previewHost');
-    host.innerHTML = stageSvg;
+   const host = document.getElementById('previewHost');
+   host.innerHTML = exportSvg;
 
-    const svgEl = host.querySelector('svg');
-    if (state.lockup === 'horizontal') {
-      svgEl.style.width = '540px';
-      svgEl.style.height = 'auto';
-    } else if (state.lockup === 'symbol') {
-      svgEl.style.width = '220px';
-      svgEl.style.height = 'auto';
-    } else {
-      svgEl.style.width = '220px';
-      svgEl.style.height = 'auto';
-    }
+   const svgEl = host.querySelector('svg');
 
-    const exportVb = exportSvg.match(/viewBox="([^"]+)"/)[1];
-    document.getElementById('stageMetaLeft').textContent = `ViewBox: ${exportVb} (Pad: ${padPct}%)`;
-    document.getElementById('stageMetaRight').innerHTML = includeIDs
-      ? '<strong>✓ 100% Outlined</strong> · Semantic IDs &amp; Classes'
-      : '<strong>✓ 100% Outlined</strong> · Classes Only (Multi-Instance Ready)';
+   // Proportional live sizing so padding frame scales smoothly without overflowing stage
+   const maxW = state.lockup === 'horizontal' ? 540 : 260;
+   const maxH = padPct > 0 ? 270 : (state.lockup === 'horizontal' ? 200 : 230);
+   const ratio = bounds.vbW / bounds.vbH;
+   let dispW = maxW;
+   let dispH = dispW / ratio;
+   if (dispH > maxH) {
+    dispH = maxH;
+    dispW = dispH * ratio;
+   }
+   svgEl.style.width = `${dispW.toFixed(1)}px`;
+   svgEl.style.height = 'auto';
+
+   // Preview-ONLY subtle dashed/dotted padding guide when padPct > 0 (never exported)
+   if (padPct > 0) {
+    const darkBg = isDarkSurface(state.surface);
+    const outerStroke = darkBg ? 'rgba(248, 250, 252, 0.52)' : 'rgba(10, 37, 64, 0.36)';
+    const innerStroke = darkBg ? 'rgba(253, 186, 116, 0.55)' : 'rgba(234, 88, 12, 0.45)';
+    const shadeFill = darkBg ? 'rgba(248, 250, 252, 0.055)' : 'rgba(234, 88, 12, 0.045)';
+
+    const ns = 'http://www.w3.org/2000/svg';
+    const guideGroup = document.createElementNS(ns, 'g');
+    guideGroup.setAttribute('data-preview-only', 'true');
+    guideGroup.setAttribute('pointer-events', 'none');
+
+    // Subtle shaded padding ring (outer minus inner artwork area)
+    const {
+     vbX,
+     vbY,
+     vbW,
+     vbH,
+     baseX,
+     baseY,
+     baseW,
+     baseH
+    } = bounds;
+    const shadePath = document.createElementNS(ns, 'path');
+    const ringD = `M${fmtN(vbX)} ${fmtN(vbY)} H${fmtN(vbX + vbW)} V${fmtN(vbY + vbH)} H${fmtN(vbX)} Z M${fmtN(baseX)} ${fmtN(baseY)} H${fmtN(baseX + baseW)} V${fmtN(baseY + baseH)} H${fmtN(baseX)} Z`;
+    shadePath.setAttribute('d', ringD);
+    shadePath.setAttribute('fill', shadeFill);
+    shadePath.setAttribute('fill-rule', 'evenodd');
+    guideGroup.appendChild(shadePath);
+
+    // Subtle dotted inner artwork boundary
+    const innerRect = document.createElementNS(ns, 'rect');
+    innerRect.setAttribute('x', fmtN(baseX));
+    innerRect.setAttribute('y', fmtN(baseY));
+    innerRect.setAttribute('width', fmtN(baseW));
+    innerRect.setAttribute('height', fmtN(baseH));
+    innerRect.setAttribute('fill', 'none');
+    innerRect.setAttribute('stroke', innerStroke);
+    innerRect.setAttribute('stroke-width', '1.15');
+    innerRect.setAttribute('stroke-dasharray', '3 3');
+    innerRect.setAttribute('vector-effect', 'non-scaling-stroke');
+    guideGroup.appendChild(innerRect);
+
+    // Subtle dashed outer export boundary (exact downloaded canvas edge)
+    const outerRect = document.createElementNS(ns, 'rect');
+    outerRect.setAttribute('x', fmtN(vbX));
+    outerRect.setAttribute('y', fmtN(vbY));
+    outerRect.setAttribute('width', fmtN(vbW));
+    outerRect.setAttribute('height', fmtN(vbH));
+    outerRect.setAttribute('fill', 'none');
+    outerRect.setAttribute('stroke', outerStroke);
+    outerRect.setAttribute('stroke-width', '1.4');
+    outerRect.setAttribute('stroke-dasharray', '6 4');
+    outerRect.setAttribute('vector-effect', 'non-scaling-stroke');
+    guideGroup.appendChild(outerRect);
+
+    svgEl.appendChild(guideGroup);
+   }
+
+   const exportVb = `${fmtN(bounds.vbX)} ${fmtN(bounds.vbY)} ${fmtN(bounds.vbW)} ${fmtN(bounds.vbH)}`;
+   document.getElementById('stageMetaLeft').textContent = `ViewBox: ${exportVb} (Pad: ${padPct}%)`;
+   document.getElementById('stageMetaRight').innerHTML = includeIDs ?
+    '<strong>✓ 100% Outlined</strong> · Semantic IDs &amp; Classes' :
+    '<strong>✓ 100% Outlined</strong> · Classes Only (Multi-Instance Ready)';
   }
 
   // =========================================================================
-  // 6. DOWNLOAD ENGINES (SVG, PNG, JPG — ALL RESPECT 0% & 10-100% PAD)
+  // 6. DOWNLOAD ENGINES (CLEAN EXPORTS — NEVER INCLUDE PREVIEW GUIDES)
   // =========================================================================
   function getFilenameBase(lockup, presetName, padPct) {
-    const lTag = lockup === 'horizontal' ? 'full-logo' : (lockup === 'symbol' ? 'symbol' : 'stacked-logo');
-    const pTag = (presetName || 'custom').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    const padTag = padPct > 0 ? `-pad${padPct}` : '';
-    return `r-alam-enterprise-${lTag}-${pTag}${padTag}`;
+   const lTag = lockup === 'horizontal' ? 'full-logo' : (lockup === 'symbol' ? 'symbol' : 'stacked-logo');
+   const pTag = (presetName || 'custom').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+   const padTag = padPct > 0 ? `-pad${padPct}` : '';
+   return `r-alam-enterprise-${lTag}-${pTag}${padTag}`;
   }
 
   function exportSVGFile(svgStr, baseName) {
-    const blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `${baseName}.svg`;
-    a.click();
-    URL.revokeObjectURL(url);
-    showToast(`Downloaded ${baseName}.svg`);
+   const blob = new Blob([svgStr], {
+    type: 'image/svg+xml;charset=utf-8'
+   });
+   const url = URL.createObjectURL(blob);
+   const a = document.createElement('a');
+   a.href = url;
+   a.download = `${baseName}.svg`;
+   a.click();
+   URL.revokeObjectURL(url);
+   showToast(`Downloaded ${baseName}.svg`);
   }
 
   function exportRasterFile(svgStr, format, baseName, targetWidth, bgColor) {
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(svgStr, 'image/svg+xml');
-    const el = doc.documentElement;
-    const vb = el.getAttribute('viewBox').split(/\s+/).map(Number);
-    const vbW = vb[2], vbH = vb[3];
+   const parser = new DOMParser();
+   const doc = parser.parseFromString(svgStr, 'image/svg+xml');
+   const el = doc.documentElement;
+   const vb = el.getAttribute('viewBox').split(/\s+/).map(Number);
+   const vbW = vb[2],
+    vbH = vb[3];
 
-    // Padding is already baked into the SVG viewBox (0% = 0px, 10-100% = exact proportional pad)
-    const canvasW = Math.round(targetWidth);
-    const canvasH = Math.max(1, Math.round(canvasW * (vbH / vbW)));
+   const canvasW = Math.round(targetWidth);
+   const canvasH = Math.max(1, Math.round(canvasW * (vbH / vbW)));
 
-    const blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const img = new Image();
+   const blob = new Blob([svgStr], {
+    type: 'image/svg+xml;charset=utf-8'
+   });
+   const url = URL.createObjectURL(blob);
+   const img = new Image();
 
-    img.onload = () => {
-      const canvas = document.createElement('canvas');
-      canvas.width = canvasW;
-      canvas.height = canvasH;
-      const ctx = canvas.getContext('2d');
+   img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = canvasW;
+    canvas.height = canvasH;
+    const ctx = canvas.getContext('2d');
 
-      if (bgColor) {
-        ctx.fillStyle = bgColor;
-        ctx.fillRect(0, 0, canvasW, canvasH);
-      }
-      ctx.imageSmoothingEnabled = true;
-      ctx.imageSmoothingQuality = 'high';
-      ctx.drawImage(img, 0, 0, canvasW, canvasH);
-      URL.revokeObjectURL(url);
+    if (bgColor) {
+     ctx.fillStyle = bgColor;
+     ctx.fillRect(0, 0, canvasW, canvasH);
+    }
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, 0, canvasW, canvasH);
+    URL.revokeObjectURL(url);
 
-      const mime = format === 'jpg' ? 'image/jpeg' : 'image/png';
-      const quality = format === 'jpg' ? 0.96 : 1.0;
-      canvas.toBlob(b => {
-        const dlUrl = URL.createObjectURL(b);
-        const a = document.createElement('a');
-        a.href = dlUrl;
-        a.download = `${baseName}-${canvasW}px.${format}`;
-        a.click();
-        URL.revokeObjectURL(dlUrl);
-        showToast(`Downloaded ${baseName}-${canvasW}px.${format}`);
-      }, mime, quality);
-    };
-    img.src = url;
+    const mime = format === 'jpg' ? 'image/jpeg' : 'image/png';
+    const quality = format === 'jpg' ? 0.96 : 1.0;
+    canvas.toBlob(b => {
+     const dlUrl = URL.createObjectURL(b);
+     const a = document.createElement('a');
+     a.href = dlUrl;
+     a.download = `${baseName}-${canvasW}px.${format}`;
+     a.click();
+     URL.revokeObjectURL(dlUrl);
+     showToast(`Downloaded ${baseName}-${canvasW}px.${format}`);
+    }, mime, quality);
+   };
+   img.src = url;
   }
 
   function downloadCurrent(format) {
-    const includeIDs = document.getElementById('optIncludeIDs').checked;
-    const symbolSquare = document.getElementById('optSymbolSquare').checked;
-    const padPct = getSafePadValue('exportPadSelect');
-    const svgStr = buildSVG({ lockup: state.lockup, colors: state.colors, includeIDs, symbolSquare, padPct });
+   const includeIDs = document.getElementById('optIncludeIDs').checked;
+   const symbolSquare = document.getElementById('optSymbolSquare').checked;
+   const padPct = getSafePadValue('exportPadRange');
+   // Fresh clean SVG without any preview dashed guide
+   const svgStr = buildSVG({
+    lockup: state.lockup,
+    colors: state.colors,
+    includeIDs,
+    symbolSquare,
+    padPct
+   });
 
-    const activePill = document.querySelector('#presetStrip .preset-pill.active');
-    const pKey = activePill ? activePill.dataset.preset : 'custom';
-    const baseName = getFilenameBase(state.lockup, pKey, padPct);
+   const activePill = document.querySelector('#presetStrip .preset-pill.active');
+   const pKey = activePill ? activePill.dataset.preset : 'custom';
+   const baseName = getFilenameBase(state.lockup, pKey, padPct);
 
-    if (format === 'svg') {
-      exportSVGFile(svgStr, baseName);
-      return;
-    }
+   if (format === 'svg') {
+    exportSVGFile(svgStr, baseName);
+    return;
+   }
 
-    const widthPx = parseInt(document.getElementById('rasterSizeSelect').value, 10) || 2000;
+   const widthPx = getSafeSizeValue('rasterSizeRange');
 
-    if (format === 'png') {
-      const transparent = document.getElementById('optPngTransparent').checked;
-      const bg = transparent ? null : (state.surface === 'transparent' ? '#FFFFFF' : state.surface);
-      exportRasterFile(svgStr, 'png', baseName, widthPx, bg);
-    } else if (format === 'jpg') {
-      const bg = state.surface === 'transparent' ? '#FFFFFF' : state.surface;
-      exportRasterFile(svgStr, 'jpg', baseName, widthPx, bg);
-    }
+   if (format === 'png') {
+    const transparent = document.getElementById('optPngTransparent').checked;
+    const bg = transparent ? null : (state.surface === 'transparent' ? '#FFFFFF' : state.surface);
+    exportRasterFile(svgStr, 'png', baseName, widthPx, bg);
+   } else if (format === 'jpg') {
+    const bg = state.surface === 'transparent' ? '#FFFFFF' : state.surface;
+    exportRasterFile(svgStr, 'jpg', baseName, widthPx, bg);
+   }
   }
 
   // =========================================================================
-  // 7. VARIANT GALLERY RENDERING & INDEPENDENT EXPORT SETTINGS
+  // 7. VARIANT GALLERY RENDERING & INDEPENDENT SLIDER EXPORT SETTINGS
   // =========================================================================
   function setGalleryLockup(l) {
-    state.galleryLockup = l;
-    document.querySelectorAll('#galleryLockupTabs .seg-tab').forEach(t => {
-      t.classList.toggle('active', t.dataset.glockup === l);
-    });
-    renderGallery();
+   state.galleryLockup = l;
+   document.querySelectorAll('#galleryLockupTabs .seg-tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.glockup === l);
+   });
+   renderGallery();
   }
 
   function renderGallery() {
-    const container = document.getElementById('variantGallery');
-    container.innerHTML = '';
+   const container = document.getElementById('variantGallery');
+   container.innerHTML = '';
 
-    Object.entries(PRESETS).forEach(([key, preset]) => {
-      const svgPreview = buildSVG({
-        lockup: state.galleryLockup,
-        colors: preset.colors,
-        includeIDs: false,
-        symbolSquare: false,
-        padPct: 0
-      });
+   Object.entries(PRESETS).forEach(([key, preset]) => {
+    const svgPreview = buildSVG({
+     lockup: state.galleryLockup,
+     colors: preset.colors,
+     includeIDs: false,
+     symbolSquare: false,
+     padPct: 0
+    });
 
-      const card = document.createElement('div');
-      card.className = 'variant-card';
-      card.innerHTML = `
+    const card = document.createElement('div');
+    card.className = 'variant-card';
+    card.innerHTML = `
         <div class="variant-stage" style="background:${preset.surface};" title="Click to load into Studio" onclick="loadVariantToStudio('${key}')">
           <span class="variant-tag">${preset.tag}</span>
           ${svgPreview}
@@ -2266,147 +3152,186 @@ ${rPath}
           </div>
         </div>
       `;
-      container.appendChild(card);
-    });
+    container.appendChild(card);
+   });
   }
 
   function loadVariantToStudio(key) {
-    setLockup(state.galleryLockup);
-    applyPreset(key);
-    document.getElementById('studio').scrollIntoView({ behavior: 'smooth' });
-    showToast(`Loaded "${PRESETS[key].name}" into Studio`);
+   setLockup(state.galleryLockup);
+   applyPreset(key);
+   document.getElementById('studio').scrollIntoView({
+    behavior: 'smooth'
+   });
+   showToast(`Loaded "${PRESETS[key].name}" into Studio`);
   }
 
   function downloadVariant(key, format) {
-    const p = PRESETS[key];
-    const includeIDs = document.getElementById('optIncludeIDs').checked;
-    const padPct = getSafePadValue('galleryPadSelect');
-    const widthPx = parseInt(document.getElementById('gallerySizeSelect').value, 10) || 2000;
-    const pngTransparent = document.getElementById('galleryPngTransparent').checked;
+   const p = PRESETS[key];
+   const includeIDs = document.getElementById('optIncludeIDs').checked;
+   const padPct = getSafePadValue('galleryPadRange');
+   const widthPx = getSafeSizeValue('gallerySizeRange');
 
-    const svgStr = buildSVG({
-      lockup: state.galleryLockup,
-      colors: p.colors,
-      includeIDs,
-      symbolSquare: true,
-      padPct
-    });
-    const baseName = getFilenameBase(state.galleryLockup, key, padPct);
+   const svgStr = buildSVG({
+    lockup: state.galleryLockup,
+    colors: p.colors,
+    includeIDs,
+    symbolSquare: true,
+    padPct
+   });
+   const baseName = getFilenameBase(state.galleryLockup, key, padPct);
 
-    if (format === 'svg') {
-      exportSVGFile(svgStr, baseName);
-    } else if (format === 'png') {
-      const bg = pngTransparent ? null : p.surface;
-      exportRasterFile(svgStr, 'png', baseName, widthPx, bg);
-    } else if (format === 'jpg') {
-      exportRasterFile(svgStr, 'jpg', baseName, widthPx, p.surface);
-    }
+   if (format === 'svg') {
+    exportSVGFile(svgStr, baseName);
+   } else if (format === 'png') {
+    // Independent PNG always exports transparent
+    exportRasterFile(svgStr, 'png', baseName, widthPx, null);
+   } else if (format === 'jpg') {
+    exportRasterFile(svgStr, 'jpg', baseName, widthPx, p.surface);
+   }
   }
 
   // =========================================================================
-  // 8. CODE MODAL (SVG & CSS)
+  // 8. SECTION 4: INTERACTIVE FONT PLAYGROUND CONTROLS
+  // =========================================================================
+  function setFontWeight(textareaId, weight, btnEl) {
+   const ta = document.getElementById(textareaId);
+   if (ta) ta.style.fontWeight = String(weight);
+   if (btnEl && btnEl.parentElement) {
+    btnEl.parentElement.querySelectorAll('.fw-pill').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+   }
+  }
+
+  function setFontSize(textareaId, labelId, px) {
+   const ta = document.getElementById(textareaId);
+   const lbl = document.getElementById(labelId);
+   if (ta) ta.style.fontSize = `${px}px`;
+   if (lbl) lbl.textContent = `${px}px`;
+  }
+
+  // =========================================================================
+  // 9. CODE MODAL (SVG & CSS)
   // =========================================================================
   function openCodeModal(tab = 'svg', customConfig = null) {
-    state.modalConfig = customConfig || {
-      lockup: state.lockup,
-      colors: { ...state.colors },
-      presetKey: document.querySelector('#presetStrip .preset-pill.active')?.dataset.preset || 'custom',
-      padPct: getSafePadValue('exportPadSelect')
-    };
-    document.getElementById('codeModal').classList.add('open');
-    switchModalTab(tab);
+   state.modalConfig = customConfig || {
+    lockup: state.lockup,
+    colors: {
+     ...state.colors
+    },
+    presetKey: document.querySelector('#presetStrip .preset-pill.active')?.dataset.preset || 'custom',
+    padPct: getSafePadValue('exportPadRange')
+   };
+   document.getElementById('codeModal').classList.add('open');
+   switchModalTab(tab);
   }
 
   function openVariantCode(key) {
-    openCodeModal('svg', {
-      lockup: state.galleryLockup,
-      colors: { ...PRESETS[key].colors },
-      presetKey: key,
-      padPct: getSafePadValue('galleryPadSelect')
-    });
+   openCodeModal('svg', {
+    lockup: state.galleryLockup,
+    colors: {
+     ...PRESETS[key].colors
+    },
+    presetKey: key,
+    padPct: getSafePadValue('galleryPadRange')
+   });
   }
 
   function closeCodeModal() {
-    document.getElementById('codeModal').classList.remove('open');
+   document.getElementById('codeModal').classList.remove('open');
   }
 
   function switchModalTab(tab) {
-    state.modalTab = tab;
-    document.getElementById('mtabSvg').classList.toggle('active', tab === 'svg');
-    document.getElementById('mtabCss').classList.toggle('active', tab === 'css');
+   state.modalTab = tab;
+   document.getElementById('mtabSvg').classList.toggle('active', tab === 'svg');
+   document.getElementById('mtabCss').classList.toggle('active', tab === 'css');
 
-    const cfg = state.modalConfig;
-    const includeIDs = document.getElementById('optIncludeIDs').checked;
-    const symbolSquare = document.getElementById('optSymbolSquare').checked;
-    const padPct = cfg.padPct !== undefined ? cfg.padPct : getSafePadValue('exportPadSelect');
+   const cfg = state.modalConfig;
+   const includeIDs = document.getElementById('optIncludeIDs').checked;
+   const symbolSquare = document.getElementById('optSymbolSquare').checked;
+   const padPct = cfg.padPct !== undefined ? cfg.padPct : getSafePadValue('exportPadRange');
 
-    if (tab === 'svg') {
-      const svgStr = buildSVG({ lockup: cfg.lockup, colors: cfg.colors, includeIDs, symbolSquare, padPct });
-      document.getElementById('modalCodeContent').textContent = svgStr;
-      const kb = (new Blob([svgStr]).size / 1024).toFixed(2);
-      document.getElementById('modalMetaInfo').textContent = `Pure Vector SVG · Pad: ${padPct}% · ${kb} KB`;
-    } else {
-      const cssStr = buildWebsiteCSS();
-      document.getElementById('modalCodeContent').textContent = cssStr;
-      document.getElementById('modalMetaInfo').textContent = 'Ready-to-paste Dark / Light Mode CSS for Website';
-    }
+   if (tab === 'svg') {
+    const svgStr = buildSVG({
+     lockup: cfg.lockup,
+     colors: cfg.colors,
+     includeIDs,
+     symbolSquare,
+     padPct
+    });
+    document.getElementById('modalCodeContent').textContent = svgStr;
+    const kb = (new Blob([svgStr]).size / 1024).toFixed(2);
+    document.getElementById('modalMetaInfo').textContent = `Pure Vector SVG · Pad: ${padPct}% · ${kb} KB`;
+   } else {
+    const cssStr = buildWebsiteCSS();
+    document.getElementById('modalCodeContent').textContent = cssStr;
+    document.getElementById('modalMetaInfo').textContent = 'Ready-to-paste Dark / Light Mode CSS for Website';
+   }
   }
 
   function copyModalCode() {
-    const code = document.getElementById('modalCodeContent').textContent;
-    copyText(code, state.modalTab === 'svg' ? 'Clean SVG code copied!' : 'Website CSS copied!');
+   const code = document.getElementById('modalCodeContent').textContent;
+   copyText(code, state.modalTab === 'svg' ? 'Clean SVG code copied!' : 'Website CSS copied!');
   }
 
   function downloadModalSVG() {
-    const cfg = state.modalConfig;
-    const includeIDs = document.getElementById('optIncludeIDs').checked;
-    const symbolSquare = document.getElementById('optSymbolSquare').checked;
-    const padPct = cfg.padPct !== undefined ? cfg.padPct : getSafePadValue('exportPadSelect');
-    const svgStr = buildSVG({ lockup: cfg.lockup, colors: cfg.colors, includeIDs, symbolSquare, padPct });
-    exportSVGFile(svgStr, getFilenameBase(cfg.lockup, cfg.presetKey, padPct));
+   const cfg = state.modalConfig;
+   const includeIDs = document.getElementById('optIncludeIDs').checked;
+   const symbolSquare = document.getElementById('optSymbolSquare').checked;
+   const padPct = cfg.padPct !== undefined ? cfg.padPct : getSafePadValue('exportPadRange');
+   const svgStr = buildSVG({
+    lockup: cfg.lockup,
+    colors: cfg.colors,
+    includeIDs,
+    symbolSquare,
+    padPct
+   });
+   exportSVGFile(svgStr, getFilenameBase(cfg.lockup, cfg.presetKey, padPct));
   }
 
   // =========================================================================
-  // 9. UTILITIES & INIT
+  // 10. UTILITIES & INIT
   // =========================================================================
   function copyText(text, message) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => showToast(message || `Copied ${text}`));
-    } else {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      showToast(message || `Copied ${text}`);
-    }
+   if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => showToast(message || `Copied ${text}`));
+   } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast(message || `Copied ${text}`);
+   }
   }
 
   function showToast(msg) {
-    const t = document.getElementById('toast');
-    t.textContent = msg;
-    t.classList.add('show');
-    clearTimeout(window._toastT);
-    window._toastT = setTimeout(() => t.classList.remove('show'), 2200);
+   const t = document.getElementById('toast');
+   t.textContent = msg;
+   t.classList.add('show');
+   clearTimeout(window._toastT);
+   window._toastT = setTimeout(() => t.classList.remove('show'), 2200);
   }
 
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') {
-      closeCodeModal();
-      closeMobileMenu();
-    }
+   if (e.key === 'Escape') {
+    closeCodeModal();
+    closeMobileMenu();
+   }
   });
 
   (function init() {
-    let savedTheme = 'system';
-    try { savedTheme = localStorage.getItem('rae_logo_pkg_theme') || 'system'; } catch (e) {}
-    setUiTheme(savedTheme);
+   let savedTheme = 'system';
+   try {
+    savedTheme = localStorage.getItem('rae_logo_pkg_theme') || 'system';
+   } catch (e) {}
+   setUiTheme(savedTheme);
 
-    syncColorInputs();
-    renderStage();
-    renderGallery();
+   syncColorInputs();
+   renderStage();
+   renderGallery();
   })();
-</script>
+ </script>
 </body>
+
 </html>

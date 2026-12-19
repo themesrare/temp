@@ -309,6 +309,7 @@
    border: 1px solid var(--border);
    border-radius: 9px;
    padding: 6px 12px;
+   width: 100%;
   }
 
   .slider-meta {
@@ -340,11 +341,94 @@
   .slider-val.pad-val {
    min-width: 44px;
   }
+  
+    .slider-input-wrap {
+   display: inline-flex;
+   align-items: center;
+   gap: 3px;
+   background: var(--surface);
+   border: 1px solid var(--border-strong);
+   border-radius: 6px;
+   padding: 2px 6px;
+   transition: border-color 0.15s ease;
+  }
+
+  .slider-input-wrap:focus-within {
+   border-color: var(--orange);
+  }
+
+  .slider-num-input {
+   width: 44px;
+   border: none;
+   outline: none;
+   background: transparent;
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11.5px;
+   font-weight: 700;
+   color: var(--text-primary);
+   text-align: right;
+   -moz-appearance: textfield;
+  }
+
+  .slider-num-input::-webkit-outer-spin-button,
+  .slider-num-input::-webkit-inner-spin-button {
+   -webkit-appearance: none;
+   margin: 0;
+  }
+
+  .slider-unit {
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11px;
+   font-weight: 600;
+   color: var(--text-muted);
+   user-select: none;
+  }
+  .size-presets-row {
+   width: 100%;
+   display: flex;
+   align-items: center;
+   gap: 6px;
+   flex-wrap: wrap;
+   padding-top: 8px;
+   border-top: 1px dashed var(--border);
+  }
+
+  .size-presets-lbl {
+   font-size: 11px;
+   font-weight: 700;
+   color: var(--text-muted);
+   margin-right: 2px;
+  }
+
+  .size-pill {
+   border: 1px solid var(--border-strong);
+   background: var(--surface-muted);
+   color: var(--text-secondary);
+   font-family: 'JetBrains Mono', ui-monospace, monospace;
+   font-size: 11px;
+   font-weight: 700;
+   padding: 3px 8px;
+   border-radius: 6px;
+   cursor: pointer;
+   transition: all 0.14s ease;
+  }
+
+  .size-pill:hover {
+   border-color: var(--orange);
+   color: var(--text-primary);
+  }
+
+  .size-pill.active {
+   background: var(--tab-active-bg);
+   border-color: var(--tab-active-bg);
+   color: #FFFFFF;
+  }
+
 
   .range-slider {
    -webkit-appearance: none;
    appearance: none;
-   width: 120px;
+   width: 100%;
    height: 5px;
    border-radius: 999px;
    background: var(--border-strong);
@@ -383,7 +467,7 @@
   /* =================================================================
        01 / READY-TO-DOWNLOAD PRODUCTION VARIANT GALLERY
        ================================================================= */
-  .variants-toolbar {
+    .variants-toolbar {
    background: var(--surface);
    border: 1px solid var(--border);
    border-radius: var(--radius);
@@ -393,15 +477,27 @@
    display: flex;
    align-items: center;
    justify-content: space-between;
-   gap: 12px;
+   gap: 14px;
    flex-wrap: wrap;
   }
 
   .gallery-export-settings {
-   display: flex;
+   flex: 1 1 520px;
+   min-width: 0;
+   display: grid;
+   grid-template-columns: minmax(0, 2.2fr) minmax(210px, 1fr);
+   gap: 12px;
    align-items: center;
-   gap: 10px;
-   flex-wrap: wrap;
+  }
+
+  .gallery-export-settings .slider-control {
+   width: 100%;
+   min-width: 0;
+  }
+
+  .gallery-export-settings .range-slider {
+   flex: 1;
+   min-width: 80px;
   }
 
   .toolbar-lbl {
@@ -410,7 +506,10 @@
    text-transform: uppercase;
    letter-spacing: 0.08em;
    color: var(--orange);
+   white-space: nowrap;
+   flex-shrink: 0;
   }
+
 
   .gallery-grid {
    display: grid;
@@ -1536,11 +1635,12 @@
     padding: 12px;
    }
 
-   .gallery-export-settings {
+      .gallery-export-settings {
     width: 100%;
-    flex-direction: column;
-    align-items: stretch;
+    flex-basis: 100%;
+    grid-template-columns: 1fr;
    }
+
 
    .slider-control {
     width: 100%;
@@ -1693,17 +1793,19 @@
    </div>
 
    <!-- Export Settings Bar for Ready-to-Download Variants (Size & Pad Sliders) -->
-   <div class="variants-toolbar">
+      <div class="variants-toolbar">
     <span class="toolbar-lbl">Export Settings:</span>
     <div class="gallery-export-settings">
-     <div class="slider-control" title="PNG / JPG Export Width (50px to 4000px)">
+     <div class="slider-control" title="PNG / JPG Export Width (16px to 4000px)">
       <div class="slider-meta">
        <span class="slider-label">Size</span>
-       <span class="slider-val" id="gallerySizeVal">250 px</span>
+       <div class="slider-input-wrap">
+        <input type="number" id="gallerySizeInput" class="slider-num-input" min="16" max="4000" step="1" value="250" aria-label="Gallery export width in pixels" oninput="onGallerySizeInput(this.value)" onchange="normalizeGallerySizeInput(this)">
+        <span class="slider-unit">px</span>
+       </div>
       </div>
-      <input type="range" id="gallerySizeRange" class="range-slider" min="50" max="4000" step="50" value="250" oninput="onGallerySizeSlide(this.value)">
+      <input type="range" id="gallerySizeRange" class="range-slider" min="16" max="4000" step="1" value="250" oninput="onGallerySizeSlide(this.value)">
      </div>
-
      <div class="slider-control" title="Safe Padding around SVG / PNG / JPG (0% to 100%)">
       <div class="slider-meta">
        <span class="slider-label">Pad</span>
@@ -1712,7 +1814,23 @@
       <input type="range" id="galleryPadRange" class="range-slider" min="0" max="100" step="1" value="0" oninput="onGalleryPadSlide(this.value)">
      </div>
     </div>
+
+    <div class="size-presets-row" id="gallerySizePresets">
+     <span class="size-presets-lbl">Quick Size:</span>
+     <button type="button" class="size-pill" data-size="32" onclick="setGallerySize(32)">32</button>
+     <button type="button" class="size-pill" data-size="48" onclick="setGallerySize(48)">48</button>
+     <button type="button" class="size-pill" data-size="64" onclick="setGallerySize(64)">64</button>
+     <button type="button" class="size-pill" data-size="128" onclick="setGallerySize(128)">128</button>
+     <button type="button" class="size-pill" data-size="180" onclick="setGallerySize(180)">180</button>
+     <button type="button" class="size-pill" data-size="192" onclick="setGallerySize(192)">192</button>
+     <button type="button" class="size-pill" data-size="256" onclick="setGallerySize(256)">256</button>
+     <button type="button" class="size-pill" data-size="512" onclick="setGallerySize(512)">512</button>
+     <button type="button" class="size-pill" data-size="1024" onclick="setGallerySize(1024)">1024</button>
+     <button type="button" class="size-pill" data-size="2000" onclick="setGallerySize(2000)">2000</button>
+     <button type="button" class="size-pill" data-size="4000" onclick="setGallerySize(4000)">4000</button>
+    </div>
    </div>
+
 
    <div class="gallery-grid" id="variantGallery"></div>
   </section>
@@ -1786,15 +1904,17 @@
        </div>
       </div>
 
-      <div class="export-opts-inline">
-       <div class="slider-control" title="PNG / JPG Export Width (50px to 4000px)">
+            <div class="export-opts-inline">
+       <div class="slider-control" title="PNG / JPG Export Width (16px to 4000px)">
         <div class="slider-meta">
          <span class="slider-label">Size</span>
-         <span class="slider-val" id="rasterSizeVal">250 px</span>
+         <div class="slider-input-wrap">
+          <input type="number" id="rasterSizeInput" class="slider-num-input" min="16" max="4000" step="1" value="250" aria-label="Export width in pixels" oninput="onStudioSizeInput(this.value)" onchange="normalizeStudioSizeInput(this)">
+          <span class="slider-unit">px</span>
+         </div>
         </div>
-        <input type="range" id="rasterSizeRange" class="range-slider" min="50" max="4000" step="50" value="250" oninput="onStudioSizeSlide(this.value)">
+        <input type="range" id="rasterSizeRange" class="range-slider" min="16" max="4000" step="1" value="250" oninput="onStudioSizeSlide(this.value)">
        </div>
-
        <div class="slider-control" title="Safe Padding around SVG / PNG / JPG (0% to 100%)">
         <div class="slider-meta">
          <span class="slider-label">Pad</span>
@@ -1803,6 +1923,22 @@
         <input type="range" id="exportPadRange" class="range-slider" min="0" max="100" step="1" value="0" oninput="onStudioPadSlide(this.value)">
        </div>
       </div>
+
+      <div class="size-presets-row" id="studioSizePresets">
+       <span class="size-presets-lbl">Quick Size:</span>
+       <button type="button" class="size-pill" data-size="32" onclick="setStudioSize(32)">32</button>
+       <button type="button" class="size-pill" data-size="48" onclick="setStudioSize(48)">48</button>
+       <button type="button" class="size-pill" data-size="64" onclick="setStudioSize(64)">64</button>
+       <button type="button" class="size-pill" data-size="128" onclick="setStudioSize(128)">128</button>
+       <button type="button" class="size-pill" data-size="180" onclick="setStudioSize(180)">180</button>
+       <button type="button" class="size-pill" data-size="192" onclick="setStudioSize(192)">192</button>
+       <button type="button" class="size-pill" data-size="256" onclick="setStudioSize(256)">256</button>
+       <button type="button" class="size-pill" data-size="512" onclick="setStudioSize(512)">512</button>
+       <button type="button" class="size-pill" data-size="1024" onclick="setStudioSize(1024)">1024</button>
+       <button type="button" class="size-pill" data-size="2000" onclick="setStudioSize(2000)">2000</button>
+       <button type="button" class="size-pill" data-size="4000" onclick="setStudioSize(4000)">4000</button>
+      </div>
+
      </div>
     </div>
 
@@ -2574,31 +2710,107 @@ EST. 2020 · +880 1631-142844</textarea>
    modalConfig: null
   };
 
-  function getSafePadValue(inputId) {
+    function getSafePadValue(inputId) {
    const el = document.getElementById(inputId);
    if (!el) return 0;
    const val = parseInt(el.value, 10);
    return Number.isNaN(val) ? 0 : Math.max(0, Math.min(100, val));
   }
 
-  function getSafeSizeValue(inputId) {
+  
+    function getSafeSizeValue(inputId) {
    const el = document.getElementById(inputId);
    if (!el) return 2000;
    const val = parseInt(el.value, 10);
-   return Number.isNaN(val) ? 2000 : Math.max(50, Math.min(4000, val));
+   return Number.isNaN(val) ? 2000 : Math.max(16, Math.min(4000, val));
+  }
+
+  function syncSizePresetPills(containerId, val) {
+   const wrap = document.getElementById(containerId);
+   if (!wrap) return;
+   const target = String(val);
+   wrap.querySelectorAll('.size-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.size === target);
+   });
+  }
+
+  function setGallerySize(px) {
+   const clamped = Math.max(16, Math.min(4000, parseInt(px, 10) || 250));
+   const input = document.getElementById('gallerySizeInput');
+   const range = document.getElementById('gallerySizeRange');
+   if (input) input.value = clamped;
+   if (range) range.value = clamped;
+   syncSizePresetPills('gallerySizePresets', clamped);
   }
 
   function onGallerySizeSlide(val) {
-   document.getElementById('gallerySizeVal').textContent = `${val} px`;
+   const input = document.getElementById('gallerySizeInput');
+   if (input) input.value = val;
+   syncSizePresetPills('gallerySizePresets', val);
+  }
+
+  function onGallerySizeInput(val) {
+   const num = parseInt(val, 10);
+   if (Number.isNaN(num)) {
+    syncSizePresetPills('gallerySizePresets', '');
+    return;
+   }
+   const clamped = Math.max(16, Math.min(4000, num));
+   const range = document.getElementById('gallerySizeRange');
+   if (range) range.value = clamped;
+   syncSizePresetPills('gallerySizePresets', num);
+  }
+
+  function normalizeGallerySizeInput(el) {
+   const num = parseInt(el.value, 10);
+   const clamped = Number.isNaN(num) ? 250 : Math.max(16, Math.min(4000, num));
+   el.value = clamped;
+   const range = document.getElementById('gallerySizeRange');
+   if (range) range.value = clamped;
+   syncSizePresetPills('gallerySizePresets', clamped);
   }
 
   function onGalleryPadSlide(val) {
    document.getElementById('galleryPadVal').textContent = `${val}%`;
   }
 
-  function onStudioSizeSlide(val) {
-   document.getElementById('rasterSizeVal').textContent = `${val} px`;
+  function setStudioSize(px) {
+   const clamped = Math.max(16, Math.min(4000, parseInt(px, 10) || 250));
+   const input = document.getElementById('rasterSizeInput');
+   const range = document.getElementById('rasterSizeRange');
+   if (input) input.value = clamped;
+   if (range) range.value = clamped;
+   syncSizePresetPills('studioSizePresets', clamped);
   }
+
+  function onStudioSizeSlide(val) {
+   const input = document.getElementById('rasterSizeInput');
+   if (input) input.value = val;
+   syncSizePresetPills('studioSizePresets', val);
+  }
+
+  function onStudioSizeInput(val) {
+   const num = parseInt(val, 10);
+   if (Number.isNaN(num)) {
+    syncSizePresetPills('studioSizePresets', '');
+    return;
+   }
+   const clamped = Math.max(16, Math.min(4000, num));
+   const range = document.getElementById('rasterSizeRange');
+   if (range) range.value = clamped;
+   syncSizePresetPills('studioSizePresets', num);
+  }
+
+  function normalizeStudioSizeInput(el) {
+   const num = parseInt(el.value, 10);
+   const clamped = Number.isNaN(num) ? 250 : Math.max(16, Math.min(4000, num));
+   el.value = clamped;
+   const range = document.getElementById('rasterSizeRange');
+   if (range) range.value = clamped;
+   syncSizePresetPills('studioSizePresets', clamped);
+  }
+
+
 
   function onStudioPadSlide(val) {
    document.getElementById('exportPadVal').textContent = `${val}%`;
@@ -3096,7 +3308,7 @@ ${rPath}
     return;
    }
 
-   const widthPx = getSafeSizeValue('rasterSizeRange');
+   const widthPx = getSafeSizeValue('rasterSizeInput');
 
    if (format === 'png') {
     const transparent = document.getElementById('optPngTransparent').checked;
@@ -3169,7 +3381,7 @@ ${rPath}
    const p = PRESETS[key];
    const includeIDs = document.getElementById('optIncludeIDs').checked;
    const padPct = getSafePadValue('galleryPadRange');
-   const widthPx = getSafeSizeValue('gallerySizeRange');
+   const widthPx = getSafeSizeValue('gallerySizeInput');
 
    const svgStr = buildSVG({
     lockup: state.galleryLockup,
